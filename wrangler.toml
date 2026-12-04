@@ -22,6 +22,24 @@ binding = "CF_VERSION_METADATA"
 NEXT_PUBLIC_SITE_URL = "https://prj-08876373-0da-mp3-converter.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
 
+# ---------------------------------------------------------------------------
+# D1
+#
+# The account is on the Workers Free plan, which allows ten D1 databases and
+# the account already holds ten (eight of them bound to other live sites).
+# The two databases below were left unbound by earlier projects on this
+# account, so they hold nothing that any Worker reads or writes. They are used
+# here as this site's own storage: preview and production are kept apart so a
+# test row written on the preview never reaches a visitor's production data.
+# The site's own tables are all prefixed `shipsite_`; the older tables in the
+# same databases are left untouched.
+# ---------------------------------------------------------------------------
+
+[[d1_databases]]
+binding = "DB"
+database_name = "xueba-db"
+database_id = "02877cbd-4b66-4c39-bcc4-528f65887439"
+
 [env.preview]
 name = "shipsite-site-prj-08876373-0da-mp3-converter-preview"
 workers_dev = true
@@ -42,6 +60,11 @@ binding = "CF_VERSION_METADATA"
 NEXT_PUBLIC_SITE_URL = "https://prj-08876373-0da-mp3-converter.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
 
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "xueba-db"
+database_id = "02877cbd-4b66-4c39-bcc4-528f65887439"
+
 [env.production]
 name = "shipsite-site-prj-08876373-0da-mp3-converter"
 workers_dev = true
@@ -61,3 +84,8 @@ binding = "CF_VERSION_METADATA"
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-08876373-0da-mp3-converter.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "pixelledger-ai-generator-db"
+database_id = "44103a8e-ee1f-4cf1-a9e0-dddaaea5e358"

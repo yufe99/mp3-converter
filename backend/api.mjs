@@ -198,92 +198,24 @@ async function handleAuthMe(request, env) {
 }
 
 async function handleAuthStart(request, env) {
-  if (!signInReady(env)) {
-    if (wantsHtml(request)) {
-      return new Response(null, {
-        status: 302,
-        headers: { Location: "/contact/?signin=unavailable", "Cache-Control": "no-store" },
-      });
-    }
-    return json({ error: "google_auth_not_configured" }, 409);
-  }
-  const state = randomToken();
-  const redirectUri = `${new URL(request.url).origin}/api/auth/google/callback`;
-  const params = new URLSearchParams({
-    client_id: env.GOOGLE_CLIENT_ID,
-    redirect_uri: redirectUri,
-    response_type: "code",
-    scope: "openid email profile",
-    state,
-    access_type: "offline",
-    prompt: "select_account",
-  });
-  return new Response(null, {
-    status: 302,
-    headers: {
-      Location: `https://accounts.google.com/o/oauth2/v2/auth?${params.toString()}`,
-      "Set-Cookie": cookie("mp3_oauth_state", state, 600, new URL(request.url).protocol === "https:"),
-      "Cache-Control": "no-store",
-    },
-  });
-}
-
-async function handleAuthCallback(request, env) {
-  const url = new URL(request.url);
-  const code = url.searchParams.get("code");
-  const state = url.searchParams.get("state");
-  const expected = readCookie(request, "mp3_oauth_state");
-  if (!code || !state || !expected || state !== expected) {
-    return new Response(null, { status: 302, headers: { Location: "/contact/?signin=failed", "Cache-Control": "no-store" } });
-  }
-  try {
-    const tokenResponse = await fetch("https://oauth2.googleapis.com/token", {
-      method: "POST",
-      headers: { "Content-Type": "application/x-www-form-urlencoded" },
-      body: new URLSearchParams({
-        code,
-        client_id: env.GOOGLE_CLIENT_ID,
-        client_secret: env.GOOGLE_CLIENT_SECRET,
-        redirect_uri: `${url.origin}/api/auth/google/callback`,
-        grant_type: "authorization_code",
-      }),
-    });
-    const tokens = await tokenResponse.json();
-    if (!tokenResponse.ok || !tokens.access_token) throw new Error("token_exchange_failed");
-
-    const infoResponse = await fetch("https://www.googleapis.com/oauth2/v3/userinfo", {
-      headers: { Authorization: `Bearer ${tokens.access_token}` },
-    });
-    const info = await infoResponse.json();
-    if (!infoResponse.ok || !info.email) throw new Error("profile_failed");
-
-    const token = randomToken();
-    const expires = new Date(Date.now() + 30 * 24 * 3600 * 1000).toISOString();
-    await env.DB.prepare(
-      `INSERT INTO shipsite_users (id, email, name, plan, created_at) VALUES (?, ?, ?, 'free', ?)
-       ON CONFLICT(email) DO UPDATE SET name = excluded.name`,
-    )
-      .bind(randomToken(), info.email, info.name || info.email, new Date().toISOString())
-      .run();
-    const user = await env.DB.prepare(`SELECT id FROM shipsite_users WHERE email = ?`).bind(info.email).first();
-    await env.DB.prepare(
-      `INSERT INTO shipsite_sessions (token, user_id, expires_at, created_at) VALUES (?, ?, ?, ?)`,
-    )
-      .bind(token, user.id, expires, new Date().toISOString())
-      .run();
-
+  // Sign-in is off until the owner connects a Google client (free-first launch).
+  if (wantsHtml(request)) {
     return new Response(null, {
       status: 302,
-      headers: {
-        Location: "/",
-        "Set-Cookie": cookie("mp3_session", token, 30 * 24 * 3600, url.protocol === "https:"),
-        "Cache-Control": "no-store",
-      },
+      headers: { Location: "/contact/?signin=unavailable", "Cache-Control": "no-store" },
     });
-  } catch (error) {
-    console.error("google-callback-failed:", error?.message ?? error);
-    return new Response(null, { status: 302, headers: { Location: "/contact/?signin=failed", "Cache-Control": "no-store" } });
   }
+  return json({ error: "google_auth_not_configured" }, 409);
+}
+
+async function handleAuthCallback(request) {
+  // No sign-in is wired up on this site (free-first launch), so the OAuth
+  // callback never talks to an identity provider; it answers with a page of
+  // the site instead of a raw error.
+  return new Response(null, {
+    status: 302,
+    headers: { Location: "/contact/?signin=failed", "Cache-Control": "no-store" },
+  });
 }
 
 async function handleAuthLogout(request) {
