@@ -1,0 +1,91 @@
+{
+  "title": "Privacy Policy: MP3 Converter Never Uploads Your Files",
+  "description": "MP3 Converter runs the conversion in your browser: your file is never uploaded, and we keep only account, plan and payment records.",
+  "h1": "MP3 Converter privacy policy: your files never leave your device",
+  "heroText": "The conversion happens on your own device, so the only data MP3 Converter holds is what you type to us or pay with.",
+  "ctas": [
+    {
+      "label": "Convert a file in your browser",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "privacy",
+      "title": "What MP3 Converter does with your data",
+      "body": "The service reads files locally and writes them back locally. Everything we keep is account, plan and payment information.",
+      "items": [
+        {
+          "title": "Your files stay on your device",
+          "body": "The converter decodes the audio and encodes the MP3 in your browser, using browser encoding on your own machine. The file is read from your disk, written back to your disk, and never uploaded."
+        },
+        {
+          "title": "What the page reads from your file",
+          "body": "To show the file name, size and audio track, the page reads the file header locally."
+        },
+        {
+          "title": "No upload, no copy",
+          "body": "No upload happens at any point: the encoded MP3 is produced by your own browser and handed back as a download. We never hold a copy and we could not open it if we did."
+        },
+        {
+          "title": "Your account",
+          "body": "If you subscribe, we store your email address, your plan and its status, and the date of each payment. Card details sit with the payment provider, not with us."
+        },
+        {
+          "title": "Server logs",
+          "body": "Our host keeps ordinary request logs — IP address, browser type, timestamp and the page requested — for security and abuse prevention. We do not use them to build a profile of you."
+        },
+        {
+          "title": "What we never collect",
+          "body": "We do not ask for your files, your contacts, your location or a copy of your music library. Metadata tags inside your files never reach us. We do not sell data, and the converter carries no advertising tracker."
+        }
+      ]
+    },
+    {
+      "id": "your-rights",
+      "title": "Your choices and your data",
+      "body": "Most of this you control by not using the service; for the rest, ask and we answer.",
+      "items": [
+        {
+          "title": "Delete your account",
+          "body": "Write to us and we remove your account record and its payment history. Your files need no deletion: they were never on our side. Use the [contact page](/contact/)."
+        },
+        {
+          "title": "Ask what we hold",
+          "body": "Ask for a copy of what we store about you and we will send it. Account and payment records are the only categories we keep."
+        },
+        {
+          "title": "No trackers to opt out of",
+          "body": "The [converter](/) has no analytics script that follows you across other sites, so there is nothing to switch off on the page itself."
+        },
+        {
+          "title": "Children",
+          "body": "The service is for adults converting media they have the right to convert. We do not knowingly collect information from children."
+        },
+        {
+          "title": "Changes to this policy",
+          "body": "When what we collect changes, we revise this page and update the date at the top. The rest of the service is covered by the [terms of use](/terms/)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Privacy",
+        "item": "https://site.example/privacy/"
+      }
+    ]
+  }
+}

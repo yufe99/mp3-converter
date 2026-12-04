@@ -1,0 +1,192 @@
+{
+  "title": "MP3 Converter: Free MP4, MOV, WAV and M4A to MP3",
+  "description": "MP3 Converter turns MP4, MOV, WAV, M4A and MP3 files into MP3 in your browser. No upload, no sign-up, no waiting queue.",
+  "h1": "MP3 Converter: MP4, MOV, WAV and M4A to MP3",
+  "heroText": "MP3 Converter turns a video or a recording into a playable MP3 in seconds, with no upload, no sign-up and no waiting queue.",
+  "ctas": [
+    {
+      "label": "Convert my file now",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See the plans",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "The converter",
+      "body": "Pick a file to start. MP4, MOV, WAV, M4A and MP3 sources are all accepted — MP4 to MP3, MOV to MP3, WAV to MP3 and M4A to MP3 all follow the same path, and only the audio track is carried into the result.",
+      "items": [
+        {
+          "title": "What the page shows you",
+          "body": "The file's name and its size appear before the encode starts, so you can check you picked the right one."
+        }
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "title": "How the conversion runs",
+      "body": "Every step happens on your own device.",
+      "steps": [
+        {
+          "title": "Read the audio",
+          "body": "The browser opens the file, reads its audio track and turns it into audio data, the way [how a browser decodes audio files](https://developer.mozilla.org/en-US/docs/Web/API/BaseAudioContext/decodeAudioData) describes."
+        },
+        {
+          "title": "Encode the MP3",
+          "body": "The encode runs in the background on the same device, so the page stays usable while it works. The first run fetches about 31 MB of engine code; later runs use the browser's cache."
+        },
+        {
+          "title": "Download the result",
+          "body": "When the encoder finishes, the page shows the MP3's real size, bitrate and duration and plays it back. The engine's licence terms and the third-party notices sit in the [terms of use](/terms/)."
+        }
+      ]
+    },
+    {
+      "id": "quality-presets",
+      "title": "Quality presets",
+      "body": "Two settings decide what comes out: the bitrate and the sample rate.",
+      "items": [
+        {
+          "title": "Bitrate presets",
+          "body": "128, 192 and 256 kbps CBR on the free plan; 320 kbps CBR and VBR on paid plans. CBR bitrate gives every second the same allowance, so the size is predictable."
+        },
+        {
+          "title": "Sample rate",
+          "body": "44.1 kHz or 48 kHz. Keep 44.1 kHz for music and voice, pick 48 kHz for video sound."
+        },
+        {
+          "title": "Defaults",
+          "body": "The default preset works without any change, and the advanced options stay collapsed until you open them."
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "title": "Your file stays on your device",
+      "body": "MP3 Converter is an independent site run by its owner, not affiliated with any platform or standards body. The conversion runs on the device that opened the page: decode, encode and download all happen in the same tab.",
+      "items": [
+        {
+          "title": "What travels over the network",
+          "body": "Only the engine code, fetched once and then cached by your browser. Your audio is never part of that request."
+        },
+        {
+          "title": "What we record",
+          "body": "Nothing about your file, because the file never reaches us. There is no server-side job to log."
+        },
+        {
+          "title": "Read the policy",
+          "body": "The [privacy policy](/privacy/) lists every piece of data this site handles and how long it is kept."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What the free plan covers",
+      "body": "The free plan has a clear ceiling, and the tool deliberately leaves some things alone.",
+      "items": [
+        {
+          "title": "Free file size",
+          "body": "One file at a time, up to 200 MB per conversion."
+        },
+        {
+          "title": "No URL downloads",
+          "body": "The tool does not pull audio from a link, and it does not cut, trim or mix what you convert."
+        },
+        {
+          "title": "Nothing kept here",
+          "body": "Conversions are not stored on our servers, so a file you converted earlier cannot be recovered from us."
+        }
+      ]
+    },
+    {
+      "id": "convert-now",
+      "title": "Convert a file now",
+      "body": "The tool is on this page. Pick a file and the MP3 is ready to download in seconds."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why is the MP3 smaller than the file I dropped?",
+      "answer": "The mp3 file format (MPEG Layer 3) is lossy: it drops detail the ear barely notices so the file fits in less space ([how MP3 stores audio](https://en.wikipedia.org/wiki/MP3)). A recording converted at 192 kbps usually lands far below the size of the source file. A higher bitrate keeps more detail, and costs more bytes."
+    },
+    {
+      "question": "Will it run on my phone?",
+      "answer": "It runs on a current phone browser, though the encode takes longer and needs free memory. A recent desktop browser such as Chrome or Edge is the smoothest route. If a file will not convert at all, send the file type and your browser through our [contact page](/contact/)."
+    },
+    {
+      "question": "Can I convert several files at once?",
+      "answer": "Not on the free plan, which takes one file at a time. Paid plans run a batch and can merge the results into a single archive. The [plans page](/pricing/) lists what each plan adds."
+    },
+    {
+      "question": "My file is already an MP3. Is converting it still worth it?",
+      "answer": "It is re-encoded at the preset you pick. Raising the bitrate above what the source used makes the file bigger without adding detail, so convert an existing MP3 only when a lower bitrate or a different sample rate is what you need."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "MP3 Converter",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Any (a current desktop browser such as Chrome or Edge)",
+    "url": "https://site.example/",
+    "description": "Convert MP4, MOV, WAV, M4A and MP3 files to MP3 in your browser, without uploading the file.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "description": "Free conversion on your own device"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "MP3 Converter",
+      "url": "https://site.example/"
+    },
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "MP3 Converter",
+      "url": "https://site.example/"
+    },
+    "mainEntity": {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why is the MP3 smaller than the file I dropped?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The mp3 file format (MPEG Layer 3) is lossy: it drops detail the ear barely notices so the file fits in less space. A recording converted at 192 kbps usually lands far below the size of the source file. A higher bitrate keeps more detail, and costs more bytes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will it run on my phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It runs on a current phone browser, though the encode takes longer and needs free memory. A recent desktop browser such as Chrome or Edge is the smoothest route. If a file will not convert at all, send the file type and your browser through our contact page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I convert several files at once?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not on the free plan, which takes one file at a time. Paid plans run a batch and can merge the results into a single archive."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My file is already an MP3. Is converting it still worth it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is re-encoded at the preset you pick. Raising the bitrate above what the source used makes the file bigger without adding detail, so convert an existing MP3 only when a lower bitrate or a different sample rate is what you need."
+          }
+        }
+      ]
+    }
+  }
+}

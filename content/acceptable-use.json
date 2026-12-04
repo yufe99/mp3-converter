@@ -1,0 +1,83 @@
+{
+  "title": "Acceptable Use Policy: Rules for MP3 Converter",
+  "description": "What you may not do with MP3 Converter: no breaking copy protection, no publishing recordings you have no right to, no abusive or automated use.",
+  "h1": "MP3 Converter acceptable use policy",
+  "heroText": "MP3 Converter is a converter, not a workaround. These rules say what may not be converted with it and what may not be done with the result.",
+  "ctas": [
+    {
+      "label": "Read the terms",
+      "href": "/terms/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "acceptable-use",
+      "title": "What is not allowed",
+      "body": "These rules apply to the files you bring and to what you do with the output.",
+      "items": [
+        {
+          "title": "Only what you have the right to",
+          "body": "You may convert a file only if you own it, licensed it, or it is free to share. MP3 Converter does not check copyright, and removing metadata tags does not make a recording yours to publish."
+        },
+        {
+          "title": "Ordinary jobs are welcome",
+          "body": "Converting an m4a to mp3 or an mp4 to mp3 is normal use when the recording is yours or licensed to you. The format you started from does not change the rules."
+        },
+        {
+          "title": "No breaking copy protection",
+          "body": "Do not use the service to defeat copy protection on paid media or to pull audio out of a protected stream. The site is for media you already hold as a file."
+        },
+        {
+          "title": "Nothing unlawful",
+          "body": "Do not convert or distribute material that is illegal where you are, including recordings of other people made without their consent."
+        },
+        {
+          "title": "No abusive or automated use",
+          "body": "Do not scrape, resell or overload the service, and do not use it to process content you have no right to host or share."
+        },
+        {
+          "title": "One account, honest use",
+          "body": "Do not share your account, resell access to a paid plan, or use a plan to serve a volume of conversions that the plan was not bought for."
+        }
+      ]
+    },
+    {
+      "id": "reporting",
+      "title": "Reporting and the rest",
+      "body": "If something looks wrong, say so; the rules above are enforced in writing.",
+      "items": [
+        {
+          "title": "Report a problem",
+          "body": "Tell us what happened with the [contact page](/contact/) — the file type, the plan you were on and what you expected to happen — and we will look into it."
+        },
+        {
+          "title": "What happens next",
+          "body": "We may withdraw access from use that breaks these rules, and we will tell you why when we do. A good-faith mistake is not treated as a breach."
+        },
+        {
+          "title": "The rest of the rules",
+          "body": "Service terms are in the [terms of use](/terms/), and how we treat your files and your account is in the [privacy policy](/privacy/)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Acceptable Use",
+        "item": "https://site.example/acceptable-use/"
+      }
+    ]
+  }
+}

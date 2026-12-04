@@ -1,0 +1,16 @@
+{
+  "name": "MP3 Converter",
+  "short_name": "MP3 Converter",
+  "description": "Free MP3 converter that runs in your browser: convert MP4, MOV, WAV, M4A and MP3 to MP3 without uploading your files, without signing up and without ads.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f5f1f2",
+  "theme_color": "#f5f1f2",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

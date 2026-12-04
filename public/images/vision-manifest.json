@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-04T02:43:07.359Z",
+  "assets": {
+    "/images/convert-now-handset.png": {
+      "path": "/images/convert-now-handset.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#263339",
+        "#2a2a2a",
+        "#dae4dd",
+        "#cadad7",
+        "#f2f0e7"
+      ],
+      "contentDescription": "Two hands hold a phone showing a camera interface aimed at a sunset over the sea.",
+      "subjectTags": [
+        "hands",
+        "smartphone",
+        "camera",
+        "recording",
+        "sunset",
+        "sea"
+      ],
+      "composition": "isolated-subject",
+      "textDensity": "some",
+      "qualityScore": 94,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-04T02:43:07.359Z",
+      "sourceEtag": "14bb6fcc384d12006316c6676096c0b6"
+    },
+    "/images/hero-creator-desk.png": {
+      "path": "/images/hero-creator-desk.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#363639",
+        "#29272a",
+        "#0d0d12",
+        "#4a4e53",
+        "#121318"
+      ],
+      "contentDescription": "Recording setup with a microphone, handheld recorder, and laptop displaying audio waveforms on a desk in daylight.",
+      "subjectTags": [
+        "desk",
+        "microphone",
+        "recorder",
+        "laptop",
+        "audio",
+        "daylight"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 92,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-04T02:43:07.359Z",
+      "sourceEtag": "1be4b86fc6aaaf1d84cd25b93ea83cae"
+    },
+    "/images/limits-single-file.png": {
+      "path": "/images/limits-single-file.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#bbb6a9",
+        "#c4c4b8",
+        "#b4a998",
+        "#c8ccc2",
+        "#bfbeb2"
+      ],
+      "contentDescription": "Laptop on a white desk displaying a folder of palm-tree images, with three brown binders and a mug nearby.",
+      "subjectTags": [
+        "laptop",
+        "folder",
+        "image-files",
+        "binders",
+        "mug",
+        "workspace"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 90,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-04T02:43:07.359Z",
+      "sourceEtag": "83f5a024a87df0524fa167df39492030"
+    },
+    "/images/quality-presets-recorder.png": {
+      "path": "/images/quality-presets-recorder.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#2a2a2a",
+        "#1a1a1a",
+        "#383838",
+        "#494949",
+        "#676767"
+      ],
+      "contentDescription": "Black-and-white close-up of a handheld audio recorder featuring a large gain knob, switches, and a level display.",
+      "subjectTags": [
+        "audio-recorder",
+        "gain-knob",
+        "level-meter",
+        "close-up",
+        "monochrome"
+      ],
+      "composition": "isolated-subject",
+      "textDensity": "none",
+      "qualityScore": 95,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "decorative-texture"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-04T02:43:07.359Z",
+      "sourceEtag": "91945aa30cc7b04a070b99b3959655f9"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-04T02:43:07.359Z"
+  }
+}

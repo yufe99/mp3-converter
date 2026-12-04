@@ -1,0 +1,105 @@
+{
+  "title": "Refund Policy: MP3 Converter Plans and Starter Pack",
+  "description": "How refunds work on MP3 Converter: the window after a payment, what a cancelled plan keeps, and how to ask for your money back.",
+  "h1": "MP3 Converter refund policy for plans and the Starter Pack",
+  "heroText": "Cancel any time and stop future charges. For a payment you have already made, a refund runs on a fixed window after the payment date.",
+  "ctas": [
+    {
+      "label": "Ask for a refund",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "refund",
+      "title": "What we refund",
+      "body": "Two situations lead to money back: a payment you ask to reverse, and a plan you cancel before you use it.",
+      "items": [
+        {
+          "title": "Cancel any time",
+          "body": "Cancel from your account and no further payment is taken. The plan stays active until the period you already paid for runs out."
+        },
+        {
+          "title": "The refund window",
+          "body": "Ask within 14 days of a payment and we refund it in full to the original payment method. Later than that, we refund the unused part of the current monthly or yearly period."
+        },
+        {
+          "title": "The one-time purchase",
+          "body": "A Starter Pack purchase is refundable like any other payment, as long as you have not used the paid features it unlocks."
+        },
+        {
+          "title": "Renewals",
+          "body": "A monthly plan renews every month and a yearly plan once a year. Each renewal is a new payment, and each payment starts its own refund window."
+        }
+      ]
+    },
+    {
+      "id": "how-to-ask",
+      "title": "How to ask",
+      "body": "One message is enough, and we keep it on file with your account.",
+      "table": {
+        "caption": "Asking MP3 Converter for a refund",
+        "columns": [
+          "Step",
+          "What to do"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Send the request",
+              "Write to us with the plan name, the date of the payment and the amount charged. If you paid by card, give the last four digits only — never send a full card number."
+            ],
+            "recordKey": "send-the-request",
+            "observedAt": "2026-11-26T14:33:43.100Z"
+          },
+          {
+            "cells": [
+              "Where to write",
+              "Use the contact page and pick the billing subject so the request reaches the right desk. We reply in writing."
+            ],
+            "recordKey": "where-to-write",
+            "observedAt": "2026-11-26T14:33:43.100Z"
+          },
+          {
+            "cells": [
+              "How long it takes",
+              "We answer refund requests within three working days. The money travels through the payment provider and can take a few days to appear on your statement."
+            ],
+            "recordKey": "how-long-it-takes",
+            "observedAt": "2026-11-26T14:33:43.100Z"
+          }
+        ],
+        "lastCheckedAt": "2026-11-26"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where do I send a refund request?",
+      "answer": "Send it through the [contact page](/contact/). Every refund request gets a written reply, and the request is filed with your account."
+    },
+    {
+      "question": "Where can I read about the plans and the rules?",
+      "answer": "What each plan includes is on the [pricing page](/pricing/), and the rules you agree to when you pay are in the [terms of use](/terms/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Refund",
+        "item": "https://site.example/refund/"
+      }
+    ]
+  }
+}

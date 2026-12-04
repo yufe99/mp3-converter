@@ -1,0 +1,23 @@
+{
+  "available": [
+    "/images/convert-now-handset.png",
+    "/images/hero-creator-desk.png",
+    "/images/limits-single-file.png",
+    "/images/quality-presets-recorder.png",
+    "/images/vision-manifest.json",
+    "/images/entities/plan-files-per-batch.svg",
+    "/images/entities/plan-vbr-quality.svg",
+    "/images/entities/plan-batch-queue.svg",
+    "/images/entities/plan-merged-archive.svg",
+    "/images/entities/plan-billing.svg",
+    "/images/entities/the-service.svg",
+    "/images/entities/what-you-may-convert.svg",
+    "/images/entities/your-output.svg",
+    "/images/entities/your-account-and-payment.svg",
+    "/images/entities/what-we-cannot-promise.svg",
+    "/images/entities/ending-the-agreement.svg",
+    "/images/entities/liability.svg",
+    "/images/entities/who-runs-the-site.svg"
+  ],
+  "missing": []
+}

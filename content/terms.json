@@ -1,0 +1,143 @@
+{
+  "title": "Terms of Use: MP3 Converter Online MP3 Conversion",
+  "description": "The terms covering MP3 Converter: what the service does, what you may do with it, what it does not promise, and how to reach us.",
+  "h1": "MP3 Converter terms of use for online MP3 conversion",
+  "heroText": "These terms cover what you may bring to MP3 Converter, what you may do with the result, what a paid plan costs, and what we do not promise.",
+  "ctas": [
+    {
+      "label": "Convert a file in your browser",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "terms",
+      "title": "The agreement",
+      "body": "Read these clauses before you convert anything or pay for a plan. Each row is one part of the agreement.",
+      "table": {
+        "caption": "MP3 Converter terms of use",
+        "columns": [
+          "Clause",
+          "What it means"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "The service",
+              "Encodes audio to MP3 (mpeg layer 3) in your browser. You bring an MP4, MOV, WAV, M4A or MP3 file; the page takes its audio track and writes the MP3 on your own device."
+            ],
+            "recordKey": "the-service",
+            "observedAt": "2026-11-26T14:33:43.100Z"
+          },
+          {
+            "cells": [
+              "What you may convert",
+              "Any file you hold the rights to: a video you shot, a recording you bought, a track you made. The same rules apply to every conversion job."
+            ],
+            "recordKey": "what-you-may-convert",
+            "observedAt": "2026-11-26T14:33:43.100Z"
+          },
+          {
+            "cells": [
+              "Your output",
+              "The MP3 you make is yours to play, publish, use commercially or ship to a client. We claim no ownership over your files or the audio they produce."
+            ],
+            "recordKey": "your-output",
+            "observedAt": "2026-11-26T14:33:43.100Z"
+          },
+          {
+            "cells": [
+              "Your account and payment",
+              "Paid plans renew on the period you chose and are charged by the payment provider. A one-time Starter Pack does not renew."
+            ],
+            "recordKey": "your-account-and-payment",
+            "observedAt": "2026-11-26T14:33:43.100Z"
+          },
+          {
+            "cells": [
+              "What we cannot promise",
+              "The service is provided as is. Encoding runs on your device, so we never see the file and cannot repair it."
+            ],
+            "recordKey": "what-we-cannot-promise",
+            "observedAt": "2026-11-26T14:33:43.100Z"
+          },
+          {
+            "cells": [
+              "Ending the agreement",
+              "You can stop using the site at any time. Cancelling a paid plan means the period you already paid for runs to its end."
+            ],
+            "recordKey": "ending-the-agreement",
+            "observedAt": "2026-11-26T14:33:43.100Z"
+          },
+          {
+            "cells": [
+              "Liability",
+              "We are not liable for lost profits, lost data or damaged files. Where the law allows, our liability is capped at what you paid us in the past twelve months."
+            ],
+            "recordKey": "liability",
+            "observedAt": "2026-11-26T14:33:43.100Z"
+          },
+          {
+            "cells": [
+              "Who runs the site",
+              "MP3 Converter is an independent site run by its owner, not affiliated with any platform or standards body. Names of formats and products mentioned belong to their owners."
+            ],
+            "recordKey": "who-runs-the-site",
+            "observedAt": "2026-11-26T14:33:43.100Z"
+          }
+        ],
+        "lastCheckedAt": "2026-11-26"
+      }
+    },
+    {
+      "id": "changes",
+      "title": "Plans, rules and contact",
+      "body": "Three documents sit alongside these terms, and each covers one part of the service.",
+      "items": [
+        {
+          "title": "The plans",
+          "body": "Every tier and what it includes is listed on the [pricing page](/pricing/)."
+        },
+        {
+          "title": "Rules of use",
+          "body": "The [acceptable use policy](/acceptable-use/) says what you may not convert and what you may not do with the service."
+        },
+        {
+          "title": "Your data",
+          "body": "The [privacy policy](/privacy/) covers your files, your account and our server logs."
+        },
+        {
+          "title": "Refunds",
+          "body": "The [refund policy](/refund/) sets the refund window and the way to ask for money back."
+        },
+        {
+          "title": "Changes to these terms",
+          "body": "We revise this page when the service changes and update the date at the top. The version published here is the one that applies."
+        },
+        {
+          "title": "Contact",
+          "body": "Questions about these terms go to the [contact page](/contact/), and we answer in writing."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Terms",
+        "item": "https://site.example/terms/"
+      }
+    ]
+  }
+}

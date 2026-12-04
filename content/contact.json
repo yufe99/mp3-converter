@@ -1,0 +1,115 @@
+{
+  "title": "Contact MP3 Converter: Support and Copyright Notices",
+  "description": "Reach MP3 Converter through the form on this page: conversion problems, billing questions, privacy requests and copyright notices. Include the details we need to act.",
+  "h1": "Contact MP3 Converter: support and copyright notices",
+  "heroText": "Use the form on this page. Every message reaches the site's own inbox, and replies come back to the address you wrote from.",
+  "ctas": [
+    {
+      "label": "Convert a file now",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "contact",
+      "title": "Write to us",
+      "body": "MP3 Converter is an independent site run by its owner. Tell us what happened and include the details listed below, so we can act without a second round of questions. Copyright notices are read here as well.",
+      "items": [
+        {
+          "title": "A conversion that came out wrong",
+          "body": "The file type, the bitrate you chose and what you expected to hear, plus the browser and version you used."
+        },
+        {
+          "title": "A file the browser would not open",
+          "body": "The file's extension and size, the app it came from, and the browser and version you used."
+        },
+        {
+          "title": "Plans, billing and refunds",
+          "body": "The plan you are on and what the question is about. Prices and what each plan includes are on the [pricing page](/pricing/)."
+        },
+        {
+          "title": "Privacy and deletion requests",
+          "body": "What you want deleted and the email address it relates to. The [privacy policy](/privacy/) lists what this site holds."
+        },
+        {
+          "title": "Copyright notices",
+          "body": "The name of the work, the address of the page where it appears, and how to reach you about it."
+        },
+        {
+          "title": "A format you want supported",
+          "body": "The format, and where you use the audio, so we know what it is for."
+        },
+        {
+          "title": "Terms of use questions",
+          "body": "Which clause you are asking about. The [terms of use](/terms/) are the version that applies."
+        }
+      ]
+    },
+    {
+      "id": "not-covered",
+      "title": "What we cannot help with",
+      "body": "Some requests fall outside what this site does, so we answer them here instead of in a message.",
+      "items": [
+        {
+          "title": "Finding or downloading audio",
+          "body": "We do not look for audio online, and we do not convert anything you find on the internet."
+        },
+        {
+          "title": "Legal advice",
+          "body": "We cannot advise on copyright law. Copyright notices are read and passed on, and that is as far as we go."
+        },
+        {
+          "title": "Recovering an earlier conversion",
+          "body": "Conversions are not stored on our servers, so a file you converted before cannot be recovered from us."
+        },
+        {
+          "title": "Bulk or automated work",
+          "body": "The tool is for people converting their own files. It is not an API."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact MP3 Converter",
+    "url": "https://site.example/contact/",
+    "description": "Reach MP3 Converter through the form on this page: conversion problems, billing questions, privacy requests and copyright notices.",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "customer support",
+      "url": "https://site.example/contact/",
+      "availableLanguage": "English"
+    },
+    "breadcrumb": {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://site.example/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Contact",
+          "item": "https://site.example/contact/"
+        }
+      ]
+    },
+    "mainEntity": {
+      "@type": "Organization",
+      "name": "MP3 Converter",
+      "url": "https://site.example/",
+      "description": "MP3 Converter is an independent site run by its owner.",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "url": "https://site.example/contact/",
+        "availableLanguage": "English"
+      }
+    }
+  }
+}

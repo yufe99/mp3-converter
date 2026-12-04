@@ -1,0 +1,1725 @@
+{
+  "title": "MP3 Converter — Convert MP4, WAV, M4A and MOV to MP3",
+  "description": "Free MP3 converter that runs in your browser: convert MP4, MOV, WAV, M4A and MP3 to MP3 without uploading your files, without signing up and without ads.",
+  "brandName": "MP3 Converter",
+  "domain": "mp3-converter.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "MP3 Converter: Free MP4, MOV, WAV and M4A to MP3",
+      "description": "MP3 Converter turns MP4, MOV, WAV, M4A and MP3 files into MP3 in your browser. No upload, no sign-up, no waiting queue.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "MP3 Converter",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "3757a048424d8a964ec9fbeedc4c265ad1084464469acf38866486b06827bfe4",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:7b6a0edc9a65934c595eb8c3595a435ddb85d73919a0787f51f18e38f002b90e",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-04"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "MP3 Converter Pricing: Free, Pro, Studio and Starter Pack",
+      "description": "MP3 Converter pricing: convert one file free, or unlock VBR quality, a batch queue and larger batches. Secure checkout, cancel anytime.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "56a974bf26e930643b6a84b6c1a22d18b5e7d5f741f3fa2f3c2da3eb4622e0d5",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:310f1ac9642349abf7e7bcfc2dba858e6c4db56aa0e616eb387170a0c444c028",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-04"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact MP3 Converter: Support and Copyright Notices",
+      "description": "Reach MP3 Converter through the form on this page: conversion problems, billing questions, privacy requests and copyright notices. Include the details we need to act.",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "5bbbdc275ee8ad7119e1f5d273f0d54bceba94978187d068230616ef76de452b",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:95573aa36c33211160d93de94b0a4135464e613f9b791608e93c807e8a9936d2",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-04"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy: MP3 Converter Never Uploads Your Files",
+      "description": "MP3 Converter runs the conversion in your browser: your file is never uploaded, and we keep only account, plan and payment records.",
+      "index": true,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "383b1420d033a10ae1ab3219b460d025afccc4eb31f0dec1350eb17cdcbd8413",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:dacd8a03de8f318ed6e801c8c2e5d5d747728a11926d2e211d5b9d434ef93072",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-04"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Use: MP3 Converter Online MP3 Conversion",
+      "description": "The terms covering MP3 Converter: what the service does, what you may do with it, what it does not promise, and how to reach us.",
+      "index": true,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "a9dfc049df54558cde671ed67a7dde6b41f1669c952e4c8761a20d176f892c98",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:4be3e3c6e20fbe98b57d6b6c6039ed29bd22f55d3a3e53b64f44332f14cf21c8",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-04"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Refund Policy: MP3 Converter Plans and Starter Pack",
+      "description": "How refunds work on MP3 Converter: the window after a payment, what a cancelled plan keeps, and how to ask for your money back.",
+      "index": false,
+      "canonical": "/refund/",
+      "navLabel": "Refund Policy: MP3 Converter Plans and Starter Pack",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "327e172a59c35aed7234ce4a20bdfe530f5fa5c599d708aa01d8c3af19623b25",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:5762c90f566782e819b179440bd1d95acadaa8d53e721666d6dec75df11d2136",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-04"
+    },
+    {
+      "path": "/acceptable-use/",
+      "contentKey": "acceptable-use",
+      "title": "Acceptable Use Policy: Rules for MP3 Converter",
+      "description": "What you may not do with MP3 Converter: no breaking copy protection, no publishing recordings you have no right to, no abusive or automated use.",
+      "index": false,
+      "canonical": "/acceptable-use/",
+      "navLabel": "Acceptable Use Policy: Rules for MP3 Converter",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/acceptable-use/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "04e1780171fb8a8211fb16f3e991c0e08415812744caae68e120b0b30becfb16",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:7e2f562e6aa4bd5e61663e1a082f7c70d042e8ced24e35b63f7904143ad09a3e",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-04"
+    }
+  ],
+  "nav": [
+    {
+      "label": "MP3 Converter",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    }
+  ],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+    "background": "#f5f1f2",
+    "surface": "#ffffff",
+    "text": "#1c1114",
+    "accent": "#ae1450",
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "",
+    "navigationModel": "",
+    "heroComposition": "",
+    "radiusFamily": "",
+    "buttonGeometry": "",
+    "surfaceTreatment": "",
+    "backgroundTexture": "",
+    "dataDisplay": "",
+    "iconLanguage": "",
+    "sectionSequence": [
+      "tool",
+      "how-it-works",
+      "quality-presets",
+      "privacy",
+      "limits",
+      "convert-now"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "",
+      "",
+      ""
+    ],
+    "typeScale": 1.4,
+    "headingWeight": 700,
+    "headingCase": "none",
+    "contentMeasure": 72,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#f5f1f2",
+      "surface": "#ffffff",
+      "text": "#1c1114",
+      "accent": "#ae1450",
+      "secondary": "#5c4a52",
+      "gradient": {
+        "angle": 180,
+        "from": "#ecd6df",
+        "to": "#e0afc1"
+      },
+      "font": "'Instrument Sans', system-ui, -apple-system, sans-serif",
+      "headingFont": "'Sora', system-ui, -apple-system, sans-serif"
+    },
+    "variantDefaults": {
+      "hero": "Headline in the display face at display size, letter-spacing",
+      "tool": "One bounded light card with four zones stacked in order — pi",
+      "cards": "",
+      "faq": "",
+      "table": "",
+      "actions": "",
+      "footer": ""
+    },
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 0.9,
+        "group": 1.15,
+        "section": 1.4
+      },
+      "displayFloorBoost": 1,
+      "textureOpacity": 0.05,
+      "motion": {
+        "duration": 0.6,
+        "distance": 1.5,
+        "ease": "cubic-bezier(0.2,0,0,1)"
+      }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "The file never leaves your device.",
+      "lede": "MP3 Converter turns MP4, MOV, WAV, M4A and MP3 into a playable MP3 in your own browser — no upload, no sign-up, no queue."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "group",
+          "variant": "the rose field: one full-bleed colour band holding the headl",
+          "span": 12,
+          "children": [
+            {
+              "type": "hero",
+              "variant": "field headline: the approved h1 and one lede at the top left",
+              "emphasis": "lead"
+            },
+            {
+              "type": "group",
+              "variant": "the white instrument card: one bounded light surface holding",
+              "children": [
+                {
+                  "type": "tool",
+                  "variant": "the pick zone: a bordered drop area with a Choose file butto",
+                  "source": "tool",
+                  "capability": "convert-local-file"
+                },
+                {
+                  "type": "tool",
+                  "variant": "the preset zone: bitrate and sample rate selects with the ad",
+                  "source": "tool",
+                  "capability": "quality-presets"
+                },
+                {
+                  "type": "tool",
+                  "variant": "the run zone: the Convert to MP3 button, the stage line nami",
+                  "source": "tool",
+                  "capability": "browser-encode"
+                },
+                {
+                  "type": "tool",
+                  "variant": "the result zone: real size, bitrate, duration, the waveform",
+                  "source": "tool",
+                  "capability": "result-and-download"
+                }
+              ]
+            },
+            {
+              "type": "media",
+              "variant": "the field's lower edge: one wide, tightly cropped photograph"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "variant": "the converter in words: one reading column that says what th",
+          "span": 12,
+          "children": [
+            {
+              "type": "prose",
+              "variant": "the heading, the paragraph that names the accepted sources a",
+              "source": "tool"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "variant": "how the conversion runs",
+          "span": 12,
+          "children": [
+            {
+              "type": "steps",
+              "variant": "three steps, each a heading and one line, numbered because t",
+              "source": "how-it-works"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "three plain blocks on the ground: a heading and a short para",
+                  "source": "quality-presets"
+                },
+                {
+                  "type": "media",
+                  "variant": "the recorder that shows what a preset decides: one square fi"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "the same three-block treatment, with the policy link as ordi",
+                  "source": "privacy"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "span": 12,
+          "children": [
+            {
+              "type": "cards",
+              "variant": "three plain blocks: the free ceiling, what the tool does not",
+              "source": "limits"
+            },
+            {
+              "type": "media",
+              "variant": "one wide, low figure of a single file waiting on the visitor"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "span": 12,
+          "children": [
+            {
+              "type": "prose",
+              "variant": "one line, then the single action back to the tool",
+              "source": "convert-now"
+            },
+            {
+              "type": "actions",
+              "variant": "one quiet link in the tool's own verb, pointing at #tool",
+              "source": "convert-now"
+            },
+            {
+              "type": "media",
+              "variant": "a square figure of the visitor holding the clip, closing the"
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "variant": "the four questions visitors ask, in the copy's order, no car"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "page opening: the approved h1 and one lede, then nothing els"
+          },
+          {
+            "type": "group",
+            "variant": "the plans, side by side: the billing switch on one line, the",
+            "span": 12,
+            "children": [
+              {
+                "type": "actions",
+                "variant": "the billing switch: two buttons, Monthly and Yearly, the act",
+                "source": "plans"
+              },
+              {
+                "type": "row",
+                "children": [
+                  {
+                    "type": "group",
+                    "span": 3,
+                    "children": [
+                      {
+                        "type": "cards",
+                        "variant": "the Free column: $0 big, what is free, one quiet outline sig",
+                        "source": "plans"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "variant": "one comparison table, header row and one rule under each row",
+            "source": "comparison"
+          },
+          {
+            "type": "group",
+            "span": 8,
+            "children": [
+              {
+                "type": "prose",
+                "variant": "the billing heading and its one line",
+                "source": "faq"
+              },
+              {
+                "type": "faq",
+                "variant": "the billing questions and their answers, in the copy's order"
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "variant": "the trust line, set small at the end of the page",
+            "source": "trust"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "page opening: the approved h1 and one lede"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "form",
+                    "variant": "the message form: name, email, subject and message in one bo",
+                    "capability": "contact-message",
+                    "children": [
+                      {
+                        "type": "input",
+                        "label": "Your name",
+                        "name": "name",
+                        "placeholder": "How should we address you?",
+                        "required": true
+                      },
+                      {
+                        "type": "input",
+                        "label": "Your email address",
+                        "name": "email",
+                        "placeholder": "you@example.com",
+                        "required": true,
+                        "inputType": "email"
+                      },
+                      {
+                        "type": "select",
+                        "label": "What is this about?",
+                        "name": "subject",
+                        "required": true,
+                        "options": [
+                          "[object Object]",
+                          "[object Object]",
+                          "[object Object]",
+                          "[object Object]",
+                          "[object Object]",
+                          "[object Object]",
+                          "[object Object]"
+                        ]
+                      },
+                      {
+                        "type": "textarea",
+                        "label": "Your message",
+                        "name": "message",
+                        "placeholder": "What happened, and what do you need us to do?",
+                        "required": true
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "what to include in the message: a heading and a short line e",
+                    "source": "contact"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 12,
+            "children": [
+              {
+                "type": "cards",
+                "variant": "what the site does not do: the same plain blocks, on a tone",
+                "source": "not-covered"
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "document opening: the approved h1 and one lede, with the lin"
+          },
+          {
+            "type": "group",
+            "span": 8,
+            "children": [
+              {
+                "type": "cards",
+                "variant": "the data clauses: a heading and a paragraph each, no icons",
+                "source": "privacy"
+              },
+              {
+                "type": "cards",
+                "variant": "the visitor's choices, same block treatment",
+                "source": "your-rights"
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "document opening: the approved h1 and one lede, with the lin"
+          },
+          {
+            "type": "group",
+            "span": 8,
+            "children": [
+              {
+                "type": "table",
+                "variant": "the clauses as a two-column table: clause and what it means",
+                "source": "terms"
+              },
+              {
+                "type": "cards",
+                "variant": "the companion documents and the change rule, as plain blocks",
+                "source": "changes"
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "document opening: the approved h1 and one lede"
+          },
+          {
+            "type": "group",
+            "span": 8,
+            "children": [
+              {
+                "type": "cards",
+                "variant": "the two refund situations and the window, as plain blocks",
+                "source": "refund"
+              },
+              {
+                "type": "table",
+                "variant": "the three steps of asking, as a two-column table",
+                "source": "how-to-ask"
+              }
+            ]
+          },
+          {
+            "type": "faq",
+            "variant": "the two refund questions and their answers"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/acceptable-use/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "document opening: the approved h1 and one lede"
+          },
+          {
+            "type": "group",
+            "span": 8,
+            "children": [
+              {
+                "type": "cards",
+                "variant": "the rules as plain blocks: a heading and a paragraph each, n",
+                "source": "acceptable-use"
+              },
+              {
+                "type": "cards",
+                "variant": "how to report and what happens next, same block treatment",
+                "source": "reporting"
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "group",
+            "variant": "the rose field: one full-bleed colour band holding the headl",
+            "span": 12,
+            "children": [
+              {
+                "type": "hero",
+                "variant": "field headline: the approved h1 and one lede at the top left",
+                "emphasis": "lead"
+              },
+              {
+                "type": "group",
+                "variant": "the white instrument card: one bounded light surface holding",
+                "children": [
+                  {
+                    "type": "tool",
+                    "variant": "the pick zone: a bordered drop area with a Choose file butto",
+                    "source": "tool",
+                    "capability": "convert-local-file"
+                  },
+                  {
+                    "type": "tool",
+                    "variant": "the preset zone: bitrate and sample rate selects with the ad",
+                    "source": "tool",
+                    "capability": "quality-presets"
+                  },
+                  {
+                    "type": "tool",
+                    "variant": "the run zone: the Convert to MP3 button, the stage line nami",
+                    "source": "tool",
+                    "capability": "browser-encode"
+                  },
+                  {
+                    "type": "tool",
+                    "variant": "the result zone: real size, bitrate, duration, the waveform",
+                    "source": "tool",
+                    "capability": "result-and-download"
+                  }
+                ]
+              },
+              {
+                "type": "media",
+                "variant": "the field's lower edge: one wide, tightly cropped photograph"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "variant": "the converter in words: one reading column that says what th",
+            "span": 12,
+            "children": [
+              {
+                "type": "prose",
+                "variant": "the heading, the paragraph that names the accepted sources a",
+                "source": "tool"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "variant": "how the conversion runs",
+            "span": 12,
+            "children": [
+              {
+                "type": "steps",
+                "variant": "three steps, each a heading and one line, numbered because t",
+                "source": "how-it-works"
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "three plain blocks on the ground: a heading and a short para",
+                    "source": "quality-presets"
+                  },
+                  {
+                    "type": "media",
+                    "variant": "the recorder that shows what a preset decides: one square fi"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "the same three-block treatment, with the policy link as ordi",
+                    "source": "privacy"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 12,
+            "children": [
+              {
+                "type": "cards",
+                "variant": "three plain blocks: the free ceiling, what the tool does not",
+                "source": "limits"
+              },
+              {
+                "type": "media",
+                "variant": "one wide, low figure of a single file waiting on the visitor"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 12,
+            "children": [
+              {
+                "type": "prose",
+                "variant": "one line, then the single action back to the tool",
+                "source": "convert-now"
+              },
+              {
+                "type": "actions",
+                "variant": "one quiet link in the tool's own verb, pointing at #tool",
+                "source": "convert-now"
+              },
+              {
+                "type": "media",
+                "variant": "a square figure of the visitor holding the clip, closing the"
+              }
+            ]
+          },
+          {
+            "type": "faq",
+            "variant": "the four questions visitors ask, in the copy's order, no car"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [
+    {
+      "id": "contact-message",
+      "title": "Send a message to MP3 Converter",
+      "summary": "The contact form trims the visitor's message, collapses its whitespace and hands the composed text to the site's own contact endpoint, which mails it to the site's inbox and reports sent or failed.",
+      "operation": "text-transform",
+      "params": {
+        "pipeline": [
+          "trim",
+          "collapse-whitespace"
+        ],
+        "sourceInput": "message"
+      },
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The trimmed message is posted to the site's own contact endpoint and stored with the site's mail records. Nothing else about the visitor is kept.",
+      "inputs": [
+        {
+          "id": "name",
+          "kind": "text",
+          "label": "Your name",
+          "placeholder": "How should we address you?",
+          "required": true
+        },
+        {
+          "id": "subject",
+          "kind": "select",
+          "label": "What is this about?",
+          "required": true,
+          "options": [
+            {
+              "value": "conversion",
+              "label": "A conversion that came out wrong"
+            },
+            {
+              "value": "unsupported-file",
+              "label": "A file the browser would not open"
+            },
+            {
+              "value": "billing",
+              "label": "Plans, billing and refunds"
+            },
+            {
+              "value": "privacy",
+              "label": "Privacy and deletion requests"
+            },
+            {
+              "value": "copyright",
+              "label": "A copyright notice"
+            },
+            {
+              "value": "format-support",
+              "label": "A format you want supported"
+            },
+            {
+              "value": "terms",
+              "label": "Terms of use questions"
+            }
+          ]
+        },
+        {
+          "id": "message",
+          "kind": "text",
+          "label": "Your message",
+          "placeholder": "What happened, and what do you need us to do?",
+          "required": true,
+          "multiline": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "text",
+          "label": "The message as it will be sent"
+        }
+      ],
+      "states": {
+        "idle": "The empty form, subject on its first option, send button not ready.",
+        "working": "The send button reads Sending… and the status line says the message is on its wa",
+        "success": "The status line reads: Your message was sent. We reply to the address you wrote",
+        "error": "The status line reads: The message was not sent. Please try again, or write to the address in the footer.",
+        "empty": "Nothing is sent until the visitor writes something; the field hint says what to include."
+      },
+      "validation": [
+        {
+          "id": "email",
+          "rule": "must contain an @ and a dot after it",
+          "message": "Enter an email address we can reply to."
+        },
+        {
+          "id": "message",
+          "rule": "at least 20 characters after trimming",
+          "message": "Tell us what happened so we can act without a second round of questions."
+        }
+      ],
+      "limits": {
+        "maxInputBytes": 8192,
+        "notes": "One message per submission; no file attachments, because files are never uploaded to this site."
+      },
+      "telemetry": [
+        "contact-form-submitted",
+        "contact-form-failed"
+      ]
+    }
+  ],
+  "toolSpecs": [
+    {
+      "id": "convert-local-file",
+      "title": "Pick a local file and read it in the browser",
+      "jtbd": "Drop in or pick an MP4, MOV, WAV, M4A or MP3 file of up to 200 MB on the free plan and the page reads its name, size and audio track locally in the browser, without sending a single byte of the file to our servers.",
+      "inputs": [
+        {
+          "id": "source-file",
+          "kind": "file",
+          "label": "Choose MP3, MP4, MOV, WAV or M4A files",
+          "required": true,
+          "typical": {
+            "kind": "video",
+            "profile": "a phone video or a podcast recording, 40-180 MB, MP4 or MOV"
+          }
+        }
+      ],
+      "output": {
+        "label": "The picked file's name, size and audio track",
+        "description": "A readout in the pick zone (element [data-file-readout]) showing the file name, its size in bytes and the audio track's duration and channel count, read from the file header inside the browser. The fi"
+      },
+      "acceptance": [
+        {
+          "id": "pick-a-wav",
+          "given": {},
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "shipsite-test-music.wav"
+            },
+            {
+              "kind": "non-empty"
+            }
+          ],
+          "files": {
+            "source-file": {
+              "name": "shipsite-test-music.wav",
+              "mimeType": "audio/wav",
+              "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
+            }
+          }
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The file is read with the browser's own File API and never posted anywhere; only the engine code (about 31 MB on the first run, then the browser cache) is fetched."
+    },
+    {
+      "id": "quality-presets",
+      "title": "Choose the bitrate and sample rate presets",
+      "jtbd": "Pick a bitrate preset (128, 192, 256 or 320 kbps CBR, plus VBR on paid plans) and a sample rate (44.1 or 48 kHz); advanced options stay collapsed and the default preset works without any change.",
+      "inputs": [
+        {
+          "id": "bitrate",
+          "kind": "select",
+          "label": "Bitrate preset",
+          "required": true,
+          "options": [
+            {
+              "value": "128",
+              "label": "128 kbps CBR"
+            },
+            {
+              "value": "192",
+              "label": "192 kbps CBR"
+            },
+            {
+              "value": "256",
+              "label": "256 kbps CBR"
+            },
+            {
+              "value": "320",
+              "label": "320 kbps CBR"
+            }
+          ]
+        },
+        {
+          "id": "sample-rate",
+          "kind": "select",
+          "label": "Sample rate",
+          "required": true,
+          "options": [
+            {
+              "value": "44.1",
+              "label": "44.1 kHz"
+            },
+            {
+              "value": "48",
+              "label": "48 kHz"
+            }
+          ]
+        }
+      ],
+      "output": {
+        "label": "The preset in force",
+        "description": "One line beside the two selects (element [data-preset-readout]) reading the preset the encode will use, for example 192 kbps CBR · 48 kHz. The advanced options (VBR, batch merge) stay behind a closed"
+      },
+      "acceptance": [
+        {
+          "id": "pick-192-at-48",
+          "given": {
+            "bitrate": "192",
+            "sample-rate": "48"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "192 kbps CBR"
+            },
+            {
+              "kind": "contains",
+              "value": "48 kHz"
+            }
+          ]
+        },
+        {
+          "id": "pick-256-at-44",
+          "given": {
+            "bitrate": "256",
+            "sample-rate": "44.1"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "256 kbps CBR"
+            },
+            {
+              "kind": "contains",
+              "value": "44.1 kHz"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Two selections held in the page; nothing about them is sent anywhere."
+    },
+    {
+      "id": "browser-encode",
+      "title": "Encode the MP3 on the visitor's device",
+      "jtbd": "The browser decodes the source audio and encodes an MP3 on the visitor's own device inside a Web Worker, showing a moving progress bar and a time estimate while the page stays usable.",
+      "inputs": [
+        {
+          "id": "source-file",
+          "kind": "file",
+          "label": "Choose MP3, MP4, MOV, WAV or M4A files",
+          "required": true,
+          "typical": {
+            "kind": "video",
+            "profile": "a phone video or a podcast recording, 40-180 MB, MP4 or MOV"
+          }
+        },
+        {
+          "id": "bitrate",
+          "kind": "select",
+          "label": "Bitrate preset",
+          "required": true,
+          "options": [
+            {
+              "value": "128",
+              "label": "128 kbps CBR"
+            },
+            {
+              "value": "192",
+              "label": "192 kbps CBR"
+            },
+            {
+              "value": "256",
+              "label": "256 kbps CBR"
+            },
+            {
+              "value": "320",
+              "label": "320 kbps CBR"
+            }
+          ]
+        }
+      ],
+      "output": {
+        "label": "The encode's progress",
+        "description": "In the run zone (element [data-encode-progress], carrying data-state of idle, working, success or error) a stage line naming the step running now — Reading the audio, then Encoding — with the percenta"
+      },
+      "acceptance": [
+        {
+          "id": "encode-a-wav",
+          "given": {
+            "bitrate": "128"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Encoding"
+            },
+            {
+              "kind": "contains",
+              "value": "100%"
+            }
+          ],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "wait-for",
+              "target": "[data-encode-progress]",
+              "attr": "data-state",
+              "value": "success",
+              "timeoutMs": 8000
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-encode-progress]",
+              "contains": "100%"
+            }
+          ],
+          "files": {
+            "source-file": {
+              "name": "shipsite-test-music.wav",
+              "mimeType": "audio/wav",
+              "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
+            }
+          }
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Decoding and encoding run in a Web Worker on the visitor's device; the first run fetches about 31 MB of engine code, which the browser then caches. The audio itself never leaves the device."
+    },
+    {
+      "id": "result-and-download",
+      "title": "Show the finished MP3 and hand it back",
+      "jtbd": "When encoding finishes, the page shows the MP3's real size, bitrate and duration, plays it back, and downloads it as a file; paid plans can also merge a batch into one archive.",
+      "inputs": [
+        {
+          "id": "source-file",
+          "kind": "file",
+          "label": "Choose MP3, MP4, MOV, WAV or M4A files",
+          "required": true,
+          "typical": {
+            "kind": "video",
+            "profile": "a phone video or a podcast recording, 40-180 MB, MP4 or MOV"
+          }
+        }
+      ],
+      "output": {
+        "label": "The finished MP3",
+        "description": "In the result zone (element [data-tool-output], carrying data-state of idle, working, success or error) three figures in tabular numerals — the real size in bytes, the bitrate (for example 128 kbps) a"
+      },
+      "acceptance": [
+        {
+          "id": "convert-and-download",
+          "given": {},
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "128 kbps"
+            },
+            {
+              "kind": "contains",
+              "value": "0:04"
+            }
+          ],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "wait-for",
+              "target": "[data-tool-output]",
+              "attr": "data-state",
+              "value": "success",
+              "timeoutMs": 8000
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "128 kbps"
+            },
+            {
+              "do": "download",
+              "target": "Download MP3",
+              "minBytes": 1000,
+              "type": "mp3"
+            }
+          ],
+          "files": {
+            "source-file": {
+              "name": "shipsite-test-music.wav",
+              "mimeType": "audio/wav",
+              "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
+            }
+          }
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The encoded MP3 is produced by the visitor's own browser and handed back as a download; the site never receives it."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Drop in or pick an MP4, MOV, WAV, M4A or MP3 file of up to 200 MB on the free plan and the page reads its name, size and audio track locally in the browser, without sending a single byte of the file to our servers.",
+      "Pick a bitrate preset (128, 192, 256 or 320 kbps CBR, plus VBR on paid plans) and a sample rate (44.1 or 48 kHz); advanced options stay collapsed and the default preset works without any change.",
+      "The browser decodes the source audio and encodes an MP3 on the visitor's own device inside a Web Worker, showing a moving progress bar and a time estimate while the page stays usable.",
+      "When encoding finishes, the page shows the MP3's real size, bitrate and duration, plays it back, and downloads it as a file; paid plans can also merge a batch into one archive."
+    ],
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
+    ]
+  },
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
+  "demandSelectionHash": "623814ec2b1a7771e8f4314bf6ca37087d2b4bf339cb221907883290600e2da5",
+  "assetPlan": [
+    {
+      "path": "/images/hero-creator-desk.png",
+      "subject": "A creator's desk after a recording: a microphone in front, a phone lying beside it, a cup within reach, daylight from one side.",
+      "purpose": "",
+      "alt": "A desk with a microphone and a phone lying beside it, lit from one side by daylight.",
+      "source": "https://images.pexels.com/photos/5083610/pexels-photo-5083610.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/electronic-devices-in-close-up-5083610/",
+      "license": "pexels-license",
+      "attribution": "Jeremy Enns via Pexels",
+      "kind": "decorative",
+      "role": "hero-subject",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Cut to a wide, tight band across the lower edge of the rose field so only the recording surface reads; the photo carries the field's bottom and stops there, wit",
+      "shape": "a wide band, cropped to a shallow letterbox"
+    },
+    {
+      "path": "/images/quality-presets-recorder.png",
+      "subject": "A close view of a handheld audio recorder's gain knob and level meter, the kind of control a preset replaces.",
+      "purpose": "",
+      "alt": "A close-up of an audio recorder's gain knob and level meter.",
+      "source": "https://images.pexels.com/photos/1774/technology-music-sound-audio.jpg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/technology-music-sound-audio-1774/",
+      "license": "pexels-license",
+      "attribution": "Little Visuals via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "quality-presets",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Set as a square figure beside the preset blocks, cropped so the knob and the meter fill it; it sits on the pale ground with no frame and no tinted tile, so it r",
+      "shape": "a square figure"
+    },
+    {
+      "path": "/images/limits-single-file.png",
+      "subject": "A single audio file resting on a laptop's own drive, the folder open on the screen, nothing in the cloud.",
+      "purpose": "",
+      "alt": "A laptop screen showing a single audio file in a folder.",
+      "source": "https://images.pexels.com/photos/8473772/pexels-photo-8473772.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/a-laptop-and-a-cup-of-coffee-on-the-table-8473772/",
+      "license": "pexels-license",
+      "attribution": "Cup of Couple via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "limits",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Set as one wide, low band that closes the limits section, cropped so the screen's folder is the only legible thing; the block text stays above it on the pale gr",
+      "shape": "a wide band, cropped to a shallow letterbox"
+    },
+    {
+      "path": "/images/convert-now-handset.png",
+      "subject": "Two hands holding a phone that has just recorded a clip, the screen toward the visitor.",
+      "purpose": "",
+      "alt": "Two hands holding a phone that has just recorded a clip.",
+      "source": "https://images.pexels.com/photos/17133308/pexels-photo-17133308.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/photo-of-a-woman-taking-pictures-of-a-sunset-with-her-smartphone-17133308/",
+      "license": "pexels-license",
+      "attribution": "Tahir Osman via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "convert-now",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Set as a square figure beside the closing line and its action, cropped tight on the hands so the phone fills the frame; it stays on the pale ground with no fram",
+      "shape": "a square figure"
+    },
+    {
+      "path": "/images/entities/plan-files-per-batch.svg",
+      "subject": "Files per batch",
+      "purpose": "",
+      "alt": "Files per batch",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plan-files-per-batch",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/plan-vbr-quality.svg",
+      "subject": "VBR quality",
+      "purpose": "",
+      "alt": "VBR quality",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plan-vbr-quality",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/plan-batch-queue.svg",
+      "subject": "Batch queue",
+      "purpose": "",
+      "alt": "Batch queue",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plan-batch-queue",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/plan-merged-archive.svg",
+      "subject": "Merge a batch into one archive",
+      "purpose": "",
+      "alt": "Merge a batch into one archive",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plan-merged-archive",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/plan-billing.svg",
+      "subject": "Billing",
+      "purpose": "",
+      "alt": "Billing",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "plan-billing",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/the-service.svg",
+      "subject": "The service",
+      "purpose": "",
+      "alt": "The service",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "the-service",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/what-you-may-convert.svg",
+      "subject": "What you may convert",
+      "purpose": "",
+      "alt": "What you may convert",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "what-you-may-convert",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/your-output.svg",
+      "subject": "Your output",
+      "purpose": "",
+      "alt": "Your output",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "your-output",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/your-account-and-payment.svg",
+      "subject": "Your account and payment",
+      "purpose": "",
+      "alt": "Your account and payment",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "your-account-and-payment",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/what-we-cannot-promise.svg",
+      "subject": "What we cannot promise",
+      "purpose": "",
+      "alt": "What we cannot promise",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "what-we-cannot-promise",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/ending-the-agreement.svg",
+      "subject": "Ending the agreement",
+      "purpose": "",
+      "alt": "Ending the agreement",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "ending-the-agreement",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/liability.svg",
+      "subject": "Liability",
+      "purpose": "",
+      "alt": "Liability",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "liability",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/who-runs-the-site.svg",
+      "subject": "Who runs the site",
+      "purpose": "",
+      "alt": "Who runs the site",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "who-runs-the-site",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
+  "recipeCss": ":root{--background:#F5F1F2;--surface:#FFFFFF;--text:#1C1114;--accent:#AE1450;--secondary:#5C4A52;--field:#AE1450;--field-ink:#FFFFFF;--field-soft:#FFE9EF;--muted:#E7CFD7;--edge:#9C848C;--hairline:#E3DCDE;--danger:#A3123F;--danger-bg:#FBE9EE;--s1:6px;--s2:12px;--s3:18px;--s4:28px;--s5:44px;--s6:72px;--r-control:4px;--r-card:8px;--display:'Sora',system-ui,-apple-system,sans-serif;--body:'Instrument Sans',system-ui,-apple-system,sans-serif;--container:1200px;--measure:72ch;--t-display:48px;--t-h2:32px;--t-lead:20px;--t-body:18px;--t-small:16px}\n*{box-sizing:border-box}\nhtml{-webkit-text-size-adjust:100%}\nbody{margin:0;background:var(--background);color:var(--text);font-family:var(--body);font-size:var(--t-body);line-height:1.62}\nh1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.14;letter-spacing:-0.015em;text-wrap:balance;margin:0}\nh1{font-size:clamp(32px,3.4vw,48px)}\nh2{font-size:clamp(26px,2.4vw,32px);margin-bottom:var(--s3)}\nh3{font-size:var(--t-lead);margin:0 0 6px}\np{margin:0 0 var(--s3);text-wrap:pretty}\na{color:var(--accent);text-underline-offset:3px}\nul,ol{margin:0;padding:0;list-style:none}\nimg{display:block;max-width:100%}\n.container{max-width:var(--container);margin-inline:auto;padding-inline:clamp(16px,4vw,32px)}\n.reading{max-width:var(--measure)}\n.site-head{background:var(--surface);border-bottom:1px solid var(--hairline)}\n.site-head .container{display:flex;align-items:center;gap:24px;min-height:64px;flex-wrap:nowrap}\n.brand{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;font-size:var(--t-lead);color:var(--text);text-decoration:none;white-space:nowrap}\n.brand svg{width:28px;height:28px;flex:none}\n.head-links{display:flex;gap:26px}\n.head-links a{color:var(--text);text-decoration:none;font-weight:500}\n.head-links a:hover{color:var(--accent)}\n.head-cta{margin-left:auto}\n.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border-radius:var(--r-control);border:2px solid transparent;font-family:var(--body);font-size:var(--t-body);font-weight:600;cursor:pointer;text-decoration:none;line-height:1.2;white-space:nowrap}\n.btn-primary{background:var(--accent);color:#fff;border-color:var(--accent)}\n.btn-primary:hover{background:#8E1043;border-color:#8E1043}\n.btn-primary:active{background:#790C39;border-color:#790C39}\n.btn-secondary{background:transparent;color:var(--accent);border-color:var(--accent)}\n.btn-secondary:hover{background:#F7E7EC}\n.btn-secondary:active{background:#EFD5DE}\n.btn-dark{background:var(--text);color:#fff;border-color:var(--text)}\n.btn-dark:hover{background:#3A2830;border-color:#3A2830}\n.btn-dark:active{background:#000;border-color:var(--accent);transform:translateY(2px)}\n.btn[aria-disabled=\"true\"]{background:var(--muted);color:#4A2733;border-color:var(--muted);cursor:not-allowed}\n:focus-visible{outline:3px solid var(--text);outline-offset:2px}\n.field :focus-visible{outline-color:#fff}\n.field{background:var(--field);color:var(--field-ink);padding:clamp(26px,3.2vw,44px) 0 0}\n.field-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);grid-template-areas:\"head card\" \"links card\";gap:clamp(14px,2vw,26px) clamp(28px,4vw,60px);align-items:start}\n.field-head{grid-area:head}\n.field-links{grid-area:links}\n.field-card{grid-area:card}\n.field h1{color:#fff;margin-bottom:14px;max-width:16ch}\n.field-head p{color:var(--field-soft);font-size:var(--t-lead);max-width:46ch;margin:0}\n.field-links a{color:#fff;font-weight:500;margin-right:20px}\n.field-links a:last-child{margin-right:0}\n.strip{margin-top:clamp(22px,3vw,40px);height:clamp(110px,12vw,150px);overflow:hidden}\n.strip img{width:100%;height:100%;object-fit:cover;object-position:center 45%}\n.card{background:var(--surface);color:var(--text);border-radius:var(--r-card);padding:20px}\n.zone{margin-bottom:16px}\n.zone:last-child{margin-bottom:0}\n.zlabel{display:block;font-size:var(--t-small);font-weight:600;color:var(--secondary);margin-bottom:6px}\n.upload{position:relative;border:2px solid var(--edge);border-radius:var(--r-control);padding:12px;background:var(--surface);text-align:center}\n.upload svg{width:20px;height:20px;stroke:var(--accent);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin:0 auto 2px}\n.upload-note{margin:0 0 8px;font-size:var(--t-small);color:var(--secondary)}\n.upload.is-dragover{border-color:var(--accent);background:#F7E7EC}\n.filepick{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}\n.filebtn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:var(--r-control);background:var(--accent);color:#fff;font-family:var(--body);font-size:var(--t-body);font-weight:600;cursor:pointer}\n.filebtn:hover{background:#8E1043}\n.filebtn:active{background:#790C39}\n.filepick:focus-visible+.filebtn{outline:3px solid var(--text);outline-offset:3px}\n.filereadout{margin:8px 0 0;font-size:var(--t-small)}\n.filereadout b{font-family:var(--display)}\n.presets{display:grid;grid-template-columns:1fr 1fr;gap:var(--s2)}\n.select{appearance:none;-webkit-appearance:none;width:100%;min-height:48px;background:var(--surface);border:2px solid var(--edge);border-radius:var(--r-control);color:var(--text);font:inherit;padding:0 38px 0 14px}\n.select:hover{border-color:var(--accent);background:#FDF7F9}\n.select:active{border-color:#8E1043;background:#F7E7EC}\n.selectwrap{position:relative}\n.selectwrap::after{content:\"\";position:absolute;right:15px;top:50%;width:9px;height:9px;border-right:2px solid var(--text);border-bottom:2px solid var(--text);transform:translateY(-70%) rotate(45deg);pointer-events:none}\n.presetline{margin:8px 0 0;font-size:var(--t-small);color:var(--secondary)}\n#primary{width:100%}\n.prog{display:none;margin-top:10px}\n.bar{height:8px;background:#EFE7E9;border-radius:4px;overflow:hidden}\n.bar>i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s ease}\n.stageline{margin:8px 0 0;font-size:var(--t-small);color:var(--secondary)}\n.err{display:none;margin-top:10px;padding:10px 14px;border-radius:var(--r-control);border-left:4px solid var(--danger);background:var(--danger-bg);color:#5C1428;font-size:var(--t-small)}\n.err b{display:block;font-family:var(--display)}\n.err a{color:var(--danger);font-weight:600}\n.res{display:none;margin-top:var(--s3);padding-top:var(--s3);border-top:1px solid var(--hairline);animation:arrive .22s ease-out both}\n@keyframes arrive{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}\n.figures{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s2)}\n.figures b{display:block;font-family:var(--display);font-size:24px;font-variant-numeric:tabular-nums;line-height:1.2}\n.figures span{font-size:var(--t-small);color:var(--secondary)}\n.wave{display:flex;align-items:flex-end;gap:3px;height:56px;margin-top:12px}\n.wave i{flex:1 1 2px;background:var(--accent);border-radius:1px;transform-origin:bottom;animation:rise .16s ease-out both}\n@keyframes rise{from{transform:scaleY(.15);opacity:0}to{transform:scaleY(1);opacity:1}}\n.resultrow{display:flex;gap:12px;margin-top:14px;align-items:stretch}\n.playbtn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 18px;border-radius:var(--r-control);border:2px solid var(--accent);background:transparent;color:var(--accent);font-family:var(--body);font-size:var(--t-body);font-weight:600;cursor:pointer}\n.playbtn:hover{background:#F7E7EC}\n.playbtn:active{background:#EFD5DE}\n.playbtn.playing{background:var(--accent);color:#fff}\n.playbtn svg{width:14px;height:14px;fill:currentColor}\n.playbtn .pauseicon{display:none}\nhtml[data-state=\"result-playing\"] .playbtn .playicon{display:none}\nhtml[data-state=\"result-playing\"] .playbtn .pauseicon{display:block}\n.playlabel-play{display:inline}\n.playlabel-pause{display:none}\nhtml[data-state=\"result-playing\"] .playlabel-play{display:none}\nhtml[data-state=\"result-playing\"] .playlabel-pause{display:inline}\n.filereadout{display:none}\nhtml[data-state=\"ready\"] .filereadout,html[data-state=\"working\"] .filereadout,html[data-state=\"partial\"] .filereadout,html[data-state=\"success\"] .filereadout,html[data-state=\"result-playing\"] .filereadout,html[data-state=\"result-paused\"] .filereadout{display:block}\nhtml[data-state=\"working\"] .prog{display:block}\nhtml[data-state=\"success\"] .res,html[data-state=\"result-playing\"] .res,html[data-state=\"result-paused\"] .res{display:block}\nhtml[data-state=\"error\"] .err{display:block}\n.waitlabel{display:none}\n.readylabel,.againlabel{display:none}\nhtml:not([data-state]) .waitlabel{display:inline}\nhtml[data-state=\"ready\"] .readylabel,html[data-state=\"working\"] .readylabel{display:inline}\nhtml[data-state=\"success\"] .againlabel,html[data-state=\"result-playing\"] .againlabel,html[data-state=\"result-paused\"] .againlabel{display:inline}\nhtml[data-state=\"success\"] #primary,html[data-state=\"result-playing\"] #primary,html[data-state=\"result-paused\"] #primary{background:transparent;color:var(--accent);border-color:var(--accent)}\n.section{padding-block:clamp(38px,5.5vw,68px)}\n.lead{max-width:var(--measure);font-size:var(--t-lead)}\n.split{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:start}\n.blocks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.4vw,32px)}\n.blocks h3{font-size:var(--t-lead)}\n.blocks p{margin:0;font-size:var(--t-body)}\n.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.4vw,32px);counter-reset:step}\n.steps li{counter-increment:step}\n.steps li::before{content:counter(step);display:block;font-family:var(--display);font-weight:700;font-size:24px;color:var(--accent);margin-bottom:8px}\n.steps p{margin:0;font-size:var(--t-body)}\n.figure{margin:0}\n.figure img{width:100%;height:auto;border-radius:var(--r-card)}\n.band{margin-top:var(--s4)}\n.band img{width:100%;height:clamp(160px,20vw,240px);object-fit:cover;border-radius:var(--r-card)}\n.closer{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:center}\n.faq{max-width:var(--measure)}\n.faq dt{font-family:var(--display);font-weight:600;font-size:var(--t-lead);margin-top:var(--s4)}\n.faq dd{margin:6px 0 0}\n.site-footer{background:var(--text);color:var(--background);padding:var(--s5) 0 var(--s4);margin-top:var(--s6)}\n.foot-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s4);max-width:640px}\n.site-footer h3{font-size:var(--t-small);color:#fff;margin-bottom:10px}\n.site-footer a{color:#FFD9E5}\n.site-footer li{margin-bottom:6px}\n.foot-note{margin:32px 0 0;font-size:var(--t-small);color:#D9C7CD;max-width:70ch}\n@media (max-width:900px){.field-grid{grid-template-columns:minmax(0,1fr);grid-template-areas:\"head\" \"card\" \"links\"}.field h1{max-width:none}.split,.closer{grid-template-columns:minmax(0,1fr)}.blocks,.steps{grid-template-columns:minmax(0,1fr)}.presets{grid-template-columns:1fr}html[data-state=\"success\"] .zone-pick,html[data-state=\"success\"] .zone-presets,html[data-state=\"result-playing\"] .zone-pick,html[data-state=\"result-playing\"] .zone-presets,html[data-state=\"result-paused\"] .zone-pick,html[data-state=\"result-paused\"] .zone-presets{display:none}}\n@media (max-width:560px){body{font-size:var(--t-body)}.site-head .container{gap:14px}.brand{font-size:var(--t-small)}.head-links{gap:16px}.head-links a{font-size:var(--t-small)}.head-cta .btn{padding:0 12px;font-size:var(--t-small)}.figures b{font-size:20px}.resultrow{flex-direction:column}}\n@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.wave i{transform:scaleY(1)}.res{opacity:1;transform:none}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+    "executableCapabilityIds": [
+      "contact-message",
+      "convert-local-file",
+      "quality-presets",
+      "browser-encode",
+      "result-and-download"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Sora:wght@400;700&display=swap"
+  ],
+  "ogImage": "/images/hero-creator-desk.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+    {
+      "title": "Product",
+      "links": [
+        {
+          "label": "MP3 Converter",
+          "href": "/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Refund Policy",
+          "href": "/refund/"
+        },
+        {
+          "label": "Acceptable Use Policy",
+          "href": "/acceptable-use/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "MP3 Converter is an independent site run by its owner, not affiliated with any platform or standards body. Conversions run in your own browser, so your files never reach us."
+}
