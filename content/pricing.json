@@ -36,7 +36,8 @@
           "group": "pro",
           "period": "monthly",
           "price": "$4.99",
-          "priceNote": "first month for new customers, then $9.99 a month",
+          "regularPrice": "$9.99",
+          "priceNote": "first month for new customers, then $9.99/mo",
           "badge": "Most popular",
           "features": [
             "20 files per batch",
@@ -45,14 +46,14 @@
             "One merged archive",
             "Cancel any time"
           ],
-          "body": "Most popular. For regular converting: 20 files per batch. The first month is $4.99 for new customers and ends on 31 December 2026; after that the plan bills at $9.99 a month. VBR quality, a batch queue and one merged archive."
+          "body": "Most popular. For regular converting: 20 files per batch. The first month is $4.99 for new customers and ends on 31 December 2026; after that the plan bills at the regular monthly price. VBR quality, a batch queue and one merged archive."
         },
         {
           "title": "Pro",
           "group": "pro",
           "period": "yearly",
-          "price": "$99",
-          "priceNote": "for the year, $8.25 a month",
+          "price": "$8.25",
+          "priceNote": "a month, save 17% — billed $99 yearly",
           "features": [
             "20 files per batch",
             "320 kbps and VBR presets",
@@ -60,7 +61,7 @@
             "One merged archive",
             "Billed once for twelve months"
           ],
-          "body": "The same Pro plan, paid once for the year: $99 in one payment. That works out at $8.25 a month, 17% less than paying month to month."
+          "body": "The same Pro plan, paid once for the year in one payment, with the batch queue and one merged archive included."
         },
         {
           "title": "Studio",
@@ -81,8 +82,8 @@
           "title": "Studio",
           "group": "studio",
           "period": "yearly",
-          "price": "$199",
-          "priceNote": "for the year, $16.58 a month",
+          "price": "$16.58",
+          "priceNote": "a month, billed $199 yearly",
           "features": [
             "100 files per batch",
             "320 kbps and VBR presets",
@@ -90,7 +91,7 @@
             "One merged archive",
             "Billed once for twelve months"
           ],
-          "body": "Studio paid once for the year: $199 in one payment. That works out at $16.58 a month, the same saving as the yearly Pro plan."
+          "body": "Studio paid once for the year in one payment, with the same saving as the yearly Pro plan."
         },
         {
           "title": "Starter Pack",
@@ -105,7 +106,7 @@
             "One merged archive",
             "Nothing to cancel"
           ],
-          "body": "Everything the paid tiers unlock, for a single payment of $27, with no subscription and nothing to cancel. Valid for 90 days, then the account falls back to the free plan."
+          "body": "Everything the paid tiers unlock, for a single payment of $27, with no subscription and nothing to cancel. Valid for 90 days, which works out at $9 a month, then the account falls back to the free plan."
         }
       ]
     },

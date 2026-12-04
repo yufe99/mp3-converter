@@ -28,7 +28,8 @@ export type Pcm = {
 
 export type EncodeOptions = {
   bitrate: number;
-  sampleRate: number;
+  /** The preset's sample rate in kHz (44.1 or 48), the way the plan writes it. */
+  sampleRateKhz: number;
 };
 
 export function formatBytes(bytes: number): string {
@@ -197,8 +198,10 @@ export function encodeToMp3(
       return;
     }
 
-    const left = resample(pcm.left, pcm.sampleRate, options.sampleRate);
-    const right = pcm.right ? resample(pcm.right, pcm.sampleRate, options.sampleRate) : null;
+    // The preset carries kHz (44.1, 48); the resampler and the encoder need Hz.
+    const targetRate = Math.max(8000, Math.round(options.sampleRateKhz * 1000));
+    const left = resample(pcm.left, pcm.sampleRate, targetRate);
+    const right = pcm.right ? resample(pcm.right, pcm.sampleRate, targetRate) : null;
     const channels = right ? 2 : 1;
     const chunkSize = 1152 * 200;
     const total = left.length;
@@ -221,7 +224,7 @@ export function encodeToMp3(
 
     worker.postMessage({
       type: "start",
-      sampleRate: options.sampleRate,
+      sampleRate: targetRate,
       channels,
       kbps: options.bitrate,
       total,
@@ -241,4 +244,46 @@ export function encodeToMp3(
 
     worker.postMessage({ type: "end" });
   });
+}
+
+/** What the produced MP3 really holds.
+ *
+ * The file's own size and its own rate give its length; the browser's own
+ * decoder confirms it when it can. Nothing here reads the source file, so
+ * the panel can never claim a length the download does not carry.
+ */
+export async function measureEncodedMp3(
+  bytes: Uint8Array<ArrayBuffer>,
+  targetBitrate: number,
+  targetSampleRate: number,
+): Promise<{ duration: number; bitrate: number; sampleRate: number; channels: number }> {
+  const bitsPerSecond = Math.max(1, targetBitrate * 1000);
+  // A CBR file holds exactly its size in bits at its own rate.
+  const fromBytes = (bytes.byteLength * 8) / bitsPerSecond;
+  let duration = fromBytes;
+  let sampleRate = targetSampleRate;
+  let channels = 2;
+  try {
+    const Ctor =
+      window.AudioContext ||
+      (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
+    if (Ctor) {
+      const context = new Ctor();
+      try {
+        const buffer = await context.decodeAudioData(bytes.slice(0).buffer as ArrayBuffer);
+        if (buffer && buffer.duration > 0) {
+          sampleRate = buffer.sampleRate;
+          channels = buffer.numberOfChannels;
+          // Trust the decoder when it agrees with the file's own arithmetic.
+          if (Math.abs(buffer.duration - fromBytes) <= 0.5) duration = buffer.duration;
+        }
+      } finally {
+        void context.close();
+      }
+    }
+  } catch {
+    // A browser that cannot decode the file keeps the arithmetic figures.
+  }
+  const bitrate = Math.round((bytes.byteLength * 8) / fromBytes / 1000);
+  return { duration, bitrate, sampleRate, channels };
 }

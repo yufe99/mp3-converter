@@ -10,6 +10,7 @@ export type PlanItem = {
   group: string;
   period: string;
   price: string;
+  regularPrice?: string;
   priceNote: string;
   badge?: string;
   features?: string[];
@@ -56,7 +57,14 @@ export function PricingCards({ plans, strings: t }: { plans: PlanItem[]; strings
                 >
                   {plan.badge ? <p className="plan__tag">{plan.badge}</p> : null}
                   <h3 className="plan__name">{plan.title}</h3>
-                  <p className="plan__price">{plan.price}</p>
+                  <p className="plan__price">
+                    {plan.regularPrice ? (
+                      <span className="plan__was">
+                        <s>{plan.regularPrice}</s>
+                      </span>
+                    ) : null}
+                    {plan.price}
+                  </p>
                   <p className="plan__note">{plan.priceNote}</p>
                   {plan.features && plan.features.length ? (
                     <ul className="plan__features">
