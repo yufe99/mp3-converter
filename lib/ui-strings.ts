@@ -73,6 +73,8 @@ const primary = {
   startAgain: "Convert another file",
   notReady: "Choose a file first",
   resultTitle: "Your MP3 is ready",
+  resultIdle: "Your converted MP3 will appear here.",
+  resultWorking: "Converting your file…",
   resultSize: "File size",
   resultBitrate: "Bitrate",
   resultLength: "Length",

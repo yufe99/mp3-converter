@@ -38,6 +38,7 @@ let total = 0;
 let done = 0;
 let parts = [];
 let lastPercent = -1;
+let sampleRate = 44100;
 
 self.onmessage = function (event) {
   const message = event.data || {};
@@ -46,7 +47,8 @@ self.onmessage = function (event) {
       const Mp3Encoder = lameEncoder();
       if (!Mp3Encoder) throw new Error("encoder missing");
       channels = message.channels === 1 ? 1 : 2;
-      encoder = new Mp3Encoder(channels, message.sampleRate, message.kbps);
+      sampleRate = message.sampleRate || 44100;
+      encoder = new Mp3Encoder(channels, sampleRate, message.kbps);
       total = message.total || 1;
       done = 0;
       parts = [];
@@ -83,7 +85,10 @@ self.onmessage = function (event) {
         offset += parts[i].length;
       }
       parts = [];
-      self.postMessage({ type: "done", bytes: bytes }, [bytes.buffer]);
+      self.postMessage(
+        { type: "done", bytes: bytes, samples: done, sampleRate: sampleRate },
+        [bytes.buffer],
+      );
       return;
     }
   } catch (error) {

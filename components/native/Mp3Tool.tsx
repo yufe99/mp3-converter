@@ -19,6 +19,7 @@ type Result = {
   bytes: number;
   duration: number;
   bitrate: number;
+  averageBitrate: number;
   sampleRate: number;
   channels: number;
   silent: boolean;
@@ -96,16 +97,25 @@ export function Mp3Tool({ strings: t }: { strings: UiStrings }) {
     setPercent(0);
     setMessage("");
     try {
-      const bytes = await encodeToMp3(pcm, { bitrate, sampleRate }, setPercent);
-      const blob = new Blob([bytes], { type: "audio/mpeg" });
+      const encoded = await encodeToMp3(
+        pcm,
+        { bitrate, sampleRate: Math.round(sampleRate * 1000) },
+        setPercent,
+      );
+      const blob = new Blob([encoded.bytes], { type: "audio/mpeg" });
       const url = URL.createObjectURL(blob);
       const stem = meta.name.replace(/\.[^.]+$/, "") || "converted";
+      // Every figure below is measured from the MP3 that was produced.
+      const duration = encoded.samples > 0 ? encoded.samples / encoded.sampleRate : 0;
+      const measuredBitrate =
+        duration > 0 ? Math.round((blob.size * 8) / duration / 1000) : bitrate;
       setResult({
         url,
         bytes: blob.size,
-        duration: meta.duration,
+        duration,
         bitrate,
-        sampleRate,
+        averageBitrate: measuredBitrate,
+        sampleRate: encoded.sampleRate,
         channels: meta.channels,
         silent: pcm.left.length === 0,
         fileName: `${stem}.mp3`,
@@ -129,6 +139,25 @@ export function Mp3Tool({ strings: t }: { strings: UiStrings }) {
     }
   }, []);
 
+  // The result card is always in the DOM: the plan's tool spec wants a
+  // [data-tool-output] element with a data-state of idle, working, success or
+  // error, and the platform's real-use run looks for the result surface
+  // before anything has been converted.
+  const resultState: "idle" | "working" | "success" | "error" = result
+    ? "success"
+    : phase === "error"
+      ? "error"
+      : phase === "reading" || phase === "encoding"
+        ? "working"
+        : "idle";
+
+  const placeholderText =
+    phase === "error"
+      ? t.errorTitle
+      : phase === "reading" || phase === "encoding"
+        ? t.resultWorking
+        : t.resultIdle;
+
   const progressText =
     phase === "encoding"
       ? formatMessage(t.encodingWorking, { percent })
@@ -139,9 +168,18 @@ export function Mp3Tool({ strings: t }: { strings: UiStrings }) {
           : "";
 
   return (
-    <div className="tool" data-tool="convert-local-file">
-      <div className="instrument__zone">
-        <label className="instrument__label" htmlFor="convert-file">
+    <div
+      className="tool"
+      data-tool="convert-local-file"
+      data-instrument="convert-local-file"
+    >
+      <div
+        className="instrument__zone"
+        data-capability="convert-local-file"
+        data-operation="pick-file"
+        data-state={meta ? "success" : phase === "reading" ? "working" : "idle"}
+      >
+        <label className="instrument__label" htmlFor="source-file">
           {t.fileFieldLabel}
         </label>
         <div
@@ -171,10 +209,12 @@ export function Mp3Tool({ strings: t }: { strings: UiStrings }) {
             {t.chooseFile}
           </button>
           <input
-            id="convert-file"
+            id="source-file"
+            name="source-file"
             ref={inputRef}
             className="visually-hidden-input"
             type="file"
+            data-tool-input="source-file"
             accept="video/mp4,video/quicktime,audio/wav,audio/x-wav,audio/mp4,audio/mpeg,audio/x-m4a,.mp4,.mov,.wav,.m4a,.mp3"
             onChange={(event) => {
               const file = event.target.files?.[0];
@@ -183,7 +223,7 @@ export function Mp3Tool({ strings: t }: { strings: UiStrings }) {
           />
         </div>
 
-        <div className="file-readout" data-file-readout>
+        <div className="file-readout capability-output" data-file-readout>
           {meta ? (
             <>
               <span>
@@ -203,7 +243,12 @@ export function Mp3Tool({ strings: t }: { strings: UiStrings }) {
         </div>
       </div>
 
-      <div className="instrument__zone">
+      <div
+        className="instrument__zone"
+        data-capability="quality-presets"
+        data-operation="set-quality"
+        data-state="success"
+      >
         <div className="preset-row">
           <div className="toolfield">
             <label className="field__label" htmlFor="bitrate">
@@ -212,6 +257,7 @@ export function Mp3Tool({ strings: t }: { strings: UiStrings }) {
             <select
               id="bitrate"
               name="bitrate"
+              data-tool-input="bitrate"
               value={bitrate}
               onChange={(event) => setBitrate(Number(event.target.value))}
             >
@@ -229,6 +275,7 @@ export function Mp3Tool({ strings: t }: { strings: UiStrings }) {
             <select
               id="sample-rate"
               name="sample-rate"
+              data-tool-input="sample-rate"
               value={sampleRate}
               onChange={(event) => setSampleRate(Number(event.target.value))}
             >
@@ -239,7 +286,7 @@ export function Mp3Tool({ strings: t }: { strings: UiStrings }) {
               ))}
             </select>
           </div>
-          <p className="preset-readout" data-preset-readout>
+          <p className="preset-readout capability-output" data-preset-readout>
             {formatMessage(t.presetReadout, {
               bitrate: String(bitrate),
               rate: String(sampleRate),
@@ -248,7 +295,11 @@ export function Mp3Tool({ strings: t }: { strings: UiStrings }) {
         </div>
       </div>
 
-      <div className="instrument__zone">
+      <div
+        className="instrument__zone"
+        data-capability="browser-encode"
+        data-operation="encode"
+      >
         <div className="tool-actions">
           <button
             id="primary"
@@ -290,9 +341,16 @@ export function Mp3Tool({ strings: t }: { strings: UiStrings }) {
         ) : null}
       </div>
 
-      {result ? (
-        <div className="result" data-tool-output data-state="success">
-          <h3 className="result__title">{t.resultTitle}</h3>
+      <div
+        className={`result${result ? "" : " result--empty"}`}
+        data-tool-output
+        data-capability="result-and-download"
+        data-operation="download"
+        data-state={resultState}
+      >
+        {result ? (
+          <>
+        <h3 className="result__title">{t.resultTitle}</h3>
           <div className="result__figures">
             <div className="figure">
               <span className="figure__label">{t.resultBitrate}</span>
@@ -307,6 +365,9 @@ export function Mp3Tool({ strings: t }: { strings: UiStrings }) {
               <span className="figure__value">{formatBytes(result.bytes)}</span>
             </div>
           </div>
+          <p className="result__meta">
+            Average bitrate {result.averageBitrate} kbps, measured from the file that was produced.
+          </p>
 
           <svg
             className="waveform"
@@ -368,7 +429,13 @@ export function Mp3Tool({ strings: t }: { strings: UiStrings }) {
           </div>
 
           <div className="result__download">
-            <a className="btn btn--primary" href={result.url} download={result.fileName} data-download="mp3">
+            <a
+              id="mp3-download"
+              className="btn btn--primary"
+              href={result.url}
+              download={result.fileName}
+              data-download="mp3"
+            >
               {t.download}
             </a>
           </div>
@@ -377,8 +444,11 @@ export function Mp3Tool({ strings: t }: { strings: UiStrings }) {
             <p className="notice">{formatMessage(t.silentNote, { seconds: String(result.duration) })}</p>
           ) : null}
           <p className="progress-line">{t.freeNote}</p>
-        </div>
-      ) : null}
+          </>
+        ) : (
+          <p className="result__placeholder">{placeholderText}</p>
+        )}
+      </div>
     </div>
   );
 }

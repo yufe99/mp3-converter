@@ -1064,7 +1064,7 @@
       ],
       "execution": "client",
       "privacy": "in-browser",
-      "privacyNote": "The file is read with the browser's own File API and never posted anywhere; only the engine code (about 31 MB on the first run, then the browser cache) is fetched."
+      "privacyNote": "The file is read with the browser's own File API and never posted anywhere; only the engine code (about 170 KB on the first run, then the browser cache) is fetched."
     },
     {
       "id": "quality-presets",
@@ -1245,7 +1245,7 @@
       ],
       "execution": "client",
       "privacy": "in-browser",
-      "privacyNote": "Decoding and encoding run in a Web Worker on the visitor's device; the first run fetches about 31 MB of engine code, which the browser then caches. The audio itself never leaves the device."
+      "privacyNote": "Decoding and encoding run in a Web Worker on the visitor's device; the first run fetches about 170 KB of engine code, which the browser then caches. The audio itself never leaves the device."
     },
     {
       "id": "result-and-download",
@@ -1332,14 +1332,6 @@
     "requiresBilling": false
   },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {
-    "reason": "no_domain",
-    "deferred": [
-      "own_domain",
-      "google_sign_in",
-      "payment_platform"
-    ]
-  },
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
@@ -1721,5 +1713,13 @@
       ]
     }
   ],
-  "footerNote": "MP3 Converter is an independent site run by its owner, not affiliated with any platform or standards body. Conversions run in your own browser, so your files never reach us."
+  "footerNote": "MP3 Converter is an independent site run by its owner, not affiliated with any platform or standards body. Conversions run in your own browser, so your files never reach us.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
+    ]
+  }
 }

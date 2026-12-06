@@ -38,7 +38,7 @@
         },
         {
           "title": "Encode the MP3",
-          "body": "The encode runs in the background on the same device, so the page stays usable while it works. The first run fetches about 31 MB of engine code; later runs use the browser's cache."
+          "body": "The encode runs in the background on the same device, so the page stays usable while it works. The first run fetches about 170 KB of engine code; later runs use the browser's cache."
         },
         {
           "title": "Download the result",

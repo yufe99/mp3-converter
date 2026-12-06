@@ -15,7 +15,7 @@ async function runTool(page, fixturePath) {
   const result = { ok: false, detail: "" };
   await page.goto(`${URL_BASE}/`, { waitUntil: "domcontentloaded" });
   await page.waitForSelector("[data-tool='convert-local-file']");
-  await page.setInputFiles("#convert-file", fixturePath);
+  await page.setInputFiles("#source-file", fixturePath);
   // The file is read in the browser; the readout fills before the start is ready.
   await page.waitForSelector("[data-file-readout] strong", { timeout: 120000 });
   const ready = await page.getAttribute("[data-tool-primary]", "aria-disabled");

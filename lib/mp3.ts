@@ -182,12 +182,19 @@ export function resample(input: Float32Array<ArrayBuffer>, from: number, to: num
   return out;
 }
 
+export type EncodedMp3 = {
+  bytes: Uint8Array<ArrayBuffer>;
+  /** How many source samples the encoder actually wrote. */
+  samples: number;
+  sampleRate: number;
+};
+
 /** Build the MP3 in the worker and hand back its bytes. */
 export function encodeToMp3(
   pcm: Pcm,
   options: EncodeOptions,
   onProgress: (percent: number) => void,
-): Promise<Uint8Array<ArrayBuffer>> {
+): Promise<EncodedMp3> {
   return new Promise((resolve, reject) => {
     let worker: Worker;
     try {
@@ -197,18 +204,32 @@ export function encodeToMp3(
       return;
     }
 
-    const left = resample(pcm.left, pcm.sampleRate, options.sampleRate);
-    const right = pcm.right ? resample(pcm.right, pcm.sampleRate, options.sampleRate) : null;
+    // The presets are written in kHz; the encoder works in Hz.
+    const targetRate = Math.round(options.sampleRate);
+    const left = resample(pcm.left, pcm.sampleRate, targetRate);
+    const right = pcm.right ? resample(pcm.right, pcm.sampleRate, targetRate) : null;
     const channels = right ? 2 : 1;
-    const chunkSize = 1152 * 200;
+    // Small enough that the progress bar moves while a long file encodes.
+    const chunkSize = 1152 * 50;
     const total = left.length;
 
     worker.onmessage = (event: MessageEvent) => {
-      const message = event.data as { type: string; percent?: number; bytes?: Uint8Array<ArrayBuffer>; message?: string };
+      const message = event.data as {
+        type: string;
+        percent?: number;
+        bytes?: Uint8Array<ArrayBuffer>;
+        samples?: number;
+        sampleRate?: number;
+        message?: string;
+      };
       if (message.type === "progress") onProgress(message.percent ?? 0);
       else if (message.type === "done" && message.bytes) {
         worker.terminate();
-        resolve(message.bytes);
+        resolve({
+          bytes: message.bytes,
+          samples: message.samples ?? total,
+          sampleRate: message.sampleRate ?? targetRate,
+        });
       } else if (message.type === "error") {
         worker.terminate();
         reject(new Error(message.message || "encode_failed"));
@@ -221,7 +242,7 @@ export function encodeToMp3(
 
     worker.postMessage({
       type: "start",
-      sampleRate: options.sampleRate,
+      sampleRate: targetRate,
       channels,
       kbps: options.bitrate,
       total,
