@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { usePathname } from "next/navigation";
 import { uiStringsFor } from "../../lib/ui-strings";
 
 type NavLink = { label?: string; href: string };
@@ -18,9 +19,21 @@ function labelOf(link: NavLink): string {
   return link.label ?? "";
 }
 
-export function SiteHeader({ config, path }: { config: ChromeConfig; path?: string }) {
+export function SiteHeader({
+  config,
+  path,
+  currentPath,
+}: {
+  config: ChromeConfig;
+  path?: string;
+  currentPath?: string;
+}) {
   const t = uiStringsFor(config.language || "en");
   const [open, setOpen] = useState(false);
+  // aria-current is resolved from the router, not from each page passing a
+  // path; `path` is kept for the native pages that already pass it.
+  const pathname = usePathname();
+  const active = currentPath ?? path ?? pathname;
   const nav = config.nav ?? [];
   const groups = config.footerGroups ?? [];
   const extra = groups.flatMap((group) => group.links).filter((link) => !nav.some((item) => item.href === link.href));
@@ -37,7 +50,7 @@ export function SiteHeader({ config, path }: { config: ChromeConfig; path?: stri
 
         <nav className="site-nav" aria-label={t.mainNavigation}>
           {nav.map((link) => (
-            <a key={link.href} href={link.href} aria-current={path === link.href ? "page" : undefined}>
+            <a key={link.href} href={link.href} aria-current={active === link.href ? "page" : undefined}>
               {labelOf(link)}
             </a>
           ))}

@@ -36,6 +36,7 @@ let encoder = null;
 let channels = 2;
 let total = 0;
 let done = 0;
+let frames = 0;
 let parts = [];
 let lastPercent = -1;
 let sampleRate = 44100;
@@ -51,6 +52,7 @@ self.onmessage = function (event) {
       encoder = new Mp3Encoder(channels, sampleRate, message.kbps);
       total = message.total || 1;
       done = 0;
+      frames = 0;
       parts = [];
       lastPercent = -1;
       self.postMessage({ type: "progress", percent: 0 });
@@ -60,9 +62,23 @@ self.onmessage = function (event) {
     if (message.type === "chunk") {
       if (!encoder) throw new Error("encoder not started");
       const left = toInt16(message.left);
-      const right = channels > 1 ? toInt16(message.right) : undefined;
-      const frame = encoder.encodeBuffer(left, right);
-      if (frame && frame.length) parts.push(new Uint8Array(frame));
+      const right = channels > 1 && message.right ? toInt16(message.right) : undefined;
+      // LAME encodes one 1152-sample frame per call. Handing it the whole
+      // array at once overflows the encoder's internal bitstream buffer and
+      // it silently drops audio, so feed it one frame at a time.
+      const frameSize = 1152;
+      const length = left.length;
+      for (let offset = 0; offset < length; offset += frameSize) {
+        const end = Math.min(length, offset + frameSize);
+        const frame = encoder.encodeBuffer(
+          left.subarray(offset, end),
+          right ? right.subarray(offset, end) : undefined,
+        );
+        if (frame && frame.length) {
+          frames += 1;
+          parts.push(new Uint8Array(frame));
+        }
+      }
       done += message.left.length;
       const percent = Math.min(99, Math.round((done / total) * 100));
       if (percent !== lastPercent) {
@@ -85,8 +101,19 @@ self.onmessage = function (event) {
         offset += parts[i].length;
       }
       parts = [];
+      const expectedFrames = Math.ceil(total / 1152);
+      if (frames < expectedFrames - 2) {
+        self.postMessage({ type: "error", message: "incomplete encode" });
+        return;
+      }
       self.postMessage(
-        { type: "done", bytes: bytes, samples: done, sampleRate: sampleRate },
+        {
+          type: "done",
+          bytes: bytes,
+          frames: frames,
+          expectedFrames: expectedFrames,
+          sampleRate: sampleRate,
+        },
         [bytes.buffer],
       );
       return;

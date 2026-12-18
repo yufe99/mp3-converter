@@ -102,21 +102,29 @@ export function Mp3Tool({ strings: t }: { strings: UiStrings }) {
         { bitrate, sampleRate: Math.round(sampleRate * 1000) },
         setPercent,
       );
+      // The encoder writes whole 1152-sample frames; when it loses some, the
+      // produced file is only a fragment of the source. Never offer a visitor
+      // a truncated download: hold it back and say what happened.
+      if (encoded.duration < meta.duration * 0.9) {
+        setResult(null);
+        setPhase("error");
+        setMessage(t.errorIncomplete);
+        return;
+      }
       const blob = new Blob([encoded.bytes], { type: "audio/mpeg" });
       const url = URL.createObjectURL(blob);
       const stem = meta.name.replace(/\.[^.]+$/, "") || "converted";
       // Every figure below is measured from the MP3 that was produced.
-      const duration = encoded.samples > 0 ? encoded.samples / encoded.sampleRate : 0;
       const measuredBitrate =
-        duration > 0 ? Math.round((blob.size * 8) / duration / 1000) : bitrate;
+        encoded.duration > 0 ? Math.round((blob.size * 8) / encoded.duration / 1000) : bitrate;
       setResult({
         url,
         bytes: blob.size,
-        duration,
-        bitrate,
+        duration: encoded.duration,
+        bitrate: encoded.bitrate > 0 ? encoded.bitrate : bitrate,
         averageBitrate: measuredBitrate,
         sampleRate: encoded.sampleRate,
-        channels: meta.channels,
+        channels: encoded.channels,
         silent: pcm.left.length === 0,
         fileName: `${stem}.mp3`,
       });

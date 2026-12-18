@@ -89,6 +89,7 @@ const primary = {
   errorDecode: "This browser could not read the audio inside this file. Export the audio again and drop that file here.",
   errorTooLarge: "This file is over the {limit} the free plan allows. Trim it or choose a smaller file.",
   errorEncode: "The encoder stopped at {percent}. Try again, or choose a lower bitrate.",
+  errorIncomplete: "The conversion came out incomplete. Try again, or choose another preset.",
   errorEmpty: "Choose a file first, then convert it.",
   silentNote: "This file carries no audio samples, so the MP3 holds {seconds} seconds of silence.",
   freeNote: "Free plan: one file at a time, up to 200 MB, up to 256 kbps.",
